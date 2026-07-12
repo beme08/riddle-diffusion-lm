@@ -64,4 +64,4 @@ Research and diagnostics. Not a production-ready riddle solver.
 
 ## Source
 
-Full source code, diagnostics, and reproduction configs: [github.com/beme08/riddle-diffusion](https://github.com/beme08/riddle-diffusion)
+Full source code, diagnostics, and reproduction configs: [github.com/beme08/riddle-diffusion-lm](https://github.com/beme08/riddle-diffusion-lm)
