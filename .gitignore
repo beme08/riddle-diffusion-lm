@@ -19,3 +19,6 @@ venv/
 # Local execution
 .DS_Store
 *.log
+
+# Packaging
+*.egg-info/

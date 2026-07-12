@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "riddle-diffusion"
+version = "1.0.0"
+description = "Diffusion-LM riddle solver — clone, pip install, and solve riddles"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = [
+    "torch>=2.1.0",
+    "numpy>=1.24",
+]
+
+[project.scripts]
+riddle-solve = "riddle_solve:main"
+
+[tool.setuptools]
+py-modules = ["riddle_diffusion", "riddle_solve"]
