@@ -131,7 +131,7 @@ python3 riddle_diffusion.py configs/phase4_scheduled.json
 
 Published checkpoints are on Hugging Face:
 
-- [Phase 3 Reconstructed (8M)](https://huggingface.co/beme08/riddle-diffusion-phase3)
+- [Phase 3 Reconstructed (8M)](https://huggingface.co/Bimaldo/riddle-diffusion-phase3)
 - Phase 4 Original (46.5M) — *available on request*
 - Phase 4 Scheduled (46.5M) — *available on request*
 
