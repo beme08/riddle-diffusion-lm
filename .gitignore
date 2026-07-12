@@ -1,0 +1,21 @@
+# Model artifacts (keep on Hugging Face)
+output/**/*.pt
+output/**/*.pth
+output/**/*.ckpt
+output/**/*.safetensors
+
+# Data and caches
+data/
+.cache/
+__pycache__/
+*.pyc
+
+# Environments and secrets
+.venv/
+venv/
+.env
+.env.*
+
+# Local execution
+.DS_Store
+*.log

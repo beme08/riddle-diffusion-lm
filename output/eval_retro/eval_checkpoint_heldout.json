@@ -1,0 +1,8275 @@
+{
+  "checkpoint": "output/phase_kaggle_k10/checkpoint.pt",
+  "split": "heldout",
+  "k1_em": 15.151515151515152,
+  "k1_correct": 10,
+  "k1_total": 66,
+  "k1_f1": 0.5692279942279943,
+  "k10_em": 15.151515151515152,
+  "k10_correct": 10,
+  "k10_total": 66,
+  "k10_f1": 0.5692279942279943,
+  "details": [
+    {
+      "riddle": "i speak without a mouth and hear without ears i have no body but i come alive with the wind what am i",
+      "gold": "an echo",
+      "gold_canon": "an echo",
+      "k1_pred": "an echo",
+      "k1_correct": true,
+      "k10_pred": "an echo",
+      "k10_correct": true,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            283,
+            293,
+            293,
+            293
+          ],
+          "raw": "an echo echo echo",
+          "canon": "an echo",
+          "log_prob": -0.007291540969163179
+        },
+        {
+          "ids": [
+            283,
+            293,
+            293,
+            293
+          ],
+          "raw": "an echo echo echo",
+          "canon": "an echo",
+          "log_prob": -0.007291540969163179
+        },
+        {
+          "ids": [
+            283,
+            293,
+            293,
+            293
+          ],
+          "raw": "an echo echo echo",
+          "canon": "an echo",
+          "log_prob": -0.007291540969163179
+        },
+        {
+          "ids": [
+            283,
+            293,
+            293,
+            293
+          ],
+          "raw": "an echo echo echo",
+          "canon": "an echo",
+          "log_prob": -0.007291540969163179
+        },
+        {
+          "ids": [
+            283,
+            293,
+            293,
+            293
+          ],
+          "raw": "an echo echo echo",
+          "canon": "an echo",
+          "log_prob": -0.007291540969163179
+        },
+        {
+          "ids": [
+            283,
+            293,
+            293,
+            293
+          ],
+          "raw": "an echo echo echo",
+          "canon": "an echo",
+          "log_prob": -0.007291540969163179
+        },
+        {
+          "ids": [
+            283,
+            293,
+            293,
+            293
+          ],
+          "raw": "an echo echo echo",
+          "canon": "an echo",
+          "log_prob": -0.007291540969163179
+        },
+        {
+          "ids": [
+            283,
+            293,
+            293,
+            293
+          ],
+          "raw": "an echo echo echo",
+          "canon": "an echo",
+          "log_prob": -0.007291540969163179
+        },
+        {
+          "ids": [
+            283,
+            293,
+            293,
+            293
+          ],
+          "raw": "an echo echo echo",
+          "canon": "an echo",
+          "log_prob": -0.007291540969163179
+        },
+        {
+          "ids": [
+            283,
+            293,
+            293,
+            293
+          ],
+          "raw": "an echo echo echo",
+          "canon": "an echo",
+          "log_prob": -0.007291540969163179
+        }
+      ],
+      "vote_counts": {
+        "an echo": 10
+      }
+    },
+    {
+      "riddle": "what has a head and a tail that are only made of gold",
+      "gold": "a coin",
+      "gold_canon": "a coin",
+      "k1_pred": "a has no cards",
+      "k1_correct": false,
+      "k10_pred": "a has no cards",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            23,
+            15,
+            231
+          ],
+          "raw": "a has no cards",
+          "canon": "a has no cards",
+          "log_prob": -3.2619829177856445
+        },
+        {
+          "ids": [
+            21,
+            23,
+            15,
+            231
+          ],
+          "raw": "a has no cards",
+          "canon": "a has no cards",
+          "log_prob": -3.2619829177856445
+        },
+        {
+          "ids": [
+            21,
+            23,
+            15,
+            231
+          ],
+          "raw": "a has no cards",
+          "canon": "a has no cards",
+          "log_prob": -3.2619829177856445
+        },
+        {
+          "ids": [
+            21,
+            23,
+            15,
+            231
+          ],
+          "raw": "a has no cards",
+          "canon": "a has no cards",
+          "log_prob": -3.2619829177856445
+        },
+        {
+          "ids": [
+            21,
+            23,
+            15,
+            231
+          ],
+          "raw": "a has no cards",
+          "canon": "a has no cards",
+          "log_prob": -3.2619829177856445
+        },
+        {
+          "ids": [
+            21,
+            23,
+            15,
+            231
+          ],
+          "raw": "a has no cards",
+          "canon": "a has no cards",
+          "log_prob": -3.2619829177856445
+        },
+        {
+          "ids": [
+            21,
+            23,
+            15,
+            231
+          ],
+          "raw": "a has no cards",
+          "canon": "a has no cards",
+          "log_prob": -3.2619829177856445
+        },
+        {
+          "ids": [
+            21,
+            23,
+            15,
+            231
+          ],
+          "raw": "a has no cards",
+          "canon": "a has no cards",
+          "log_prob": -3.2619829177856445
+        },
+        {
+          "ids": [
+            21,
+            23,
+            15,
+            231
+          ],
+          "raw": "a has no cards",
+          "canon": "a has no cards",
+          "log_prob": -3.2619829177856445
+        },
+        {
+          "ids": [
+            21,
+            23,
+            15,
+            231
+          ],
+          "raw": "a has no cards",
+          "canon": "a has no cards",
+          "log_prob": -3.2619829177856445
+        }
+      ],
+      "vote_counts": {
+        "a has no cards": 10
+      }
+    },
+    {
+      "riddle": "i have a head and a tail that will never meet having too many of me is always a treat what am i",
+      "gold": "a coin",
+      "gold_canon": "a coin",
+      "k1_pred": "a has left",
+      "k1_correct": false,
+      "k10_pred": "a has left",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            23,
+            387,
+            387
+          ],
+          "raw": "a has left left",
+          "canon": "a has left",
+          "log_prob": -3.1357321739196777
+        },
+        {
+          "ids": [
+            21,
+            23,
+            387,
+            387
+          ],
+          "raw": "a has left left",
+          "canon": "a has left",
+          "log_prob": -3.1357321739196777
+        },
+        {
+          "ids": [
+            21,
+            23,
+            387,
+            387
+          ],
+          "raw": "a has left left",
+          "canon": "a has left",
+          "log_prob": -3.1357321739196777
+        },
+        {
+          "ids": [
+            21,
+            23,
+            387,
+            387
+          ],
+          "raw": "a has left left",
+          "canon": "a has left",
+          "log_prob": -3.1357321739196777
+        },
+        {
+          "ids": [
+            21,
+            23,
+            387,
+            387
+          ],
+          "raw": "a has left left",
+          "canon": "a has left",
+          "log_prob": -3.1357321739196777
+        },
+        {
+          "ids": [
+            21,
+            24,
+            387,
+            387
+          ],
+          "raw": "a keys left left",
+          "canon": "a keys left",
+          "log_prob": -3.0528931617736816
+        },
+        {
+          "ids": [
+            21,
+            23,
+            387,
+            387
+          ],
+          "raw": "a has left left",
+          "canon": "a has left",
+          "log_prob": -3.1357321739196777
+        },
+        {
+          "ids": [
+            21,
+            23,
+            387,
+            387
+          ],
+          "raw": "a has left left",
+          "canon": "a has left",
+          "log_prob": -3.1357321739196777
+        },
+        {
+          "ids": [
+            21,
+            23,
+            387,
+            387
+          ],
+          "raw": "a has left left",
+          "canon": "a has left",
+          "log_prob": -3.1357321739196777
+        },
+        {
+          "ids": [
+            21,
+            23,
+            387,
+            387
+          ],
+          "raw": "a has left left",
+          "canon": "a has left",
+          "log_prob": -3.1357321739196777
+        }
+      ],
+      "vote_counts": {
+        "a has left": 9,
+        "a keys left": 1
+      }
+    },
+    {
+      "riddle": "i have keys but no locks i have space but no room you can enter but not go in what am i",
+      "gold": "a keyboard",
+      "gold_canon": "a keyboard",
+      "k1_pred": "a keyboard cards",
+      "k1_correct": false,
+      "k10_pred": "a keyboard cards",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            33,
+            33,
+            231
+          ],
+          "raw": "a keyboard keyboard cards",
+          "canon": "a keyboard cards",
+          "log_prob": -0.02160576544702053
+        },
+        {
+          "ids": [
+            21,
+            33,
+            33,
+            231
+          ],
+          "raw": "a keyboard keyboard cards",
+          "canon": "a keyboard cards",
+          "log_prob": -0.02160576544702053
+        },
+        {
+          "ids": [
+            21,
+            33,
+            33,
+            231
+          ],
+          "raw": "a keyboard keyboard cards",
+          "canon": "a keyboard cards",
+          "log_prob": -0.02160576544702053
+        },
+        {
+          "ids": [
+            21,
+            33,
+            33,
+            231
+          ],
+          "raw": "a keyboard keyboard cards",
+          "canon": "a keyboard cards",
+          "log_prob": -0.02160576544702053
+        },
+        {
+          "ids": [
+            21,
+            33,
+            33,
+            231
+          ],
+          "raw": "a keyboard keyboard cards",
+          "canon": "a keyboard cards",
+          "log_prob": -0.02160576544702053
+        },
+        {
+          "ids": [
+            21,
+            33,
+            33,
+            231
+          ],
+          "raw": "a keyboard keyboard cards",
+          "canon": "a keyboard cards",
+          "log_prob": -0.02160576544702053
+        },
+        {
+          "ids": [
+            21,
+            33,
+            33,
+            231
+          ],
+          "raw": "a keyboard keyboard cards",
+          "canon": "a keyboard cards",
+          "log_prob": -0.02160576544702053
+        },
+        {
+          "ids": [
+            21,
+            33,
+            33,
+            231
+          ],
+          "raw": "a keyboard keyboard cards",
+          "canon": "a keyboard cards",
+          "log_prob": -0.02160576544702053
+        },
+        {
+          "ids": [
+            21,
+            33,
+            33,
+            231
+          ],
+          "raw": "a keyboard keyboard cards",
+          "canon": "a keyboard cards",
+          "log_prob": -0.02160576544702053
+        },
+        {
+          "ids": [
+            21,
+            33,
+            33,
+            231
+          ],
+          "raw": "a keyboard keyboard cards",
+          "canon": "a keyboard cards",
+          "log_prob": -0.02160576544702053
+        }
+      ],
+      "vote_counts": {
+        "a keyboard cards": 10
+      }
+    },
+    {
+      "riddle": "what comes once in a minute twice in a moment but never in a thousand years",
+      "gold": "the letter m",
+      "gold_canon": "the letter m",
+      "k1_pred": "the letter m",
+      "k1_correct": true,
+      "k10_pred": "the letter m",
+      "k10_correct": true,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            2,
+            175,
+            271,
+            175
+          ],
+          "raw": "the letter m letter",
+          "canon": "the letter m",
+          "log_prob": -0.08797458559274673
+        },
+        {
+          "ids": [
+            2,
+            175,
+            271,
+            175
+          ],
+          "raw": "the letter m letter",
+          "canon": "the letter m",
+          "log_prob": -0.08797458559274673
+        },
+        {
+          "ids": [
+            2,
+            175,
+            271,
+            175
+          ],
+          "raw": "the letter m letter",
+          "canon": "the letter m",
+          "log_prob": -0.08797458559274673
+        },
+        {
+          "ids": [
+            2,
+            175,
+            271,
+            175
+          ],
+          "raw": "the letter m letter",
+          "canon": "the letter m",
+          "log_prob": -0.08797458559274673
+        },
+        {
+          "ids": [
+            2,
+            175,
+            271,
+            175
+          ],
+          "raw": "the letter m letter",
+          "canon": "the letter m",
+          "log_prob": -0.08797458559274673
+        },
+        {
+          "ids": [
+            2,
+            175,
+            271,
+            175
+          ],
+          "raw": "the letter m letter",
+          "canon": "the letter m",
+          "log_prob": -0.08797458559274673
+        },
+        {
+          "ids": [
+            2,
+            175,
+            271,
+            175
+          ],
+          "raw": "the letter m letter",
+          "canon": "the letter m",
+          "log_prob": -0.08797458559274673
+        },
+        {
+          "ids": [
+            2,
+            175,
+            271,
+            175
+          ],
+          "raw": "the letter m letter",
+          "canon": "the letter m",
+          "log_prob": -0.08797458559274673
+        },
+        {
+          "ids": [
+            2,
+            175,
+            271,
+            175
+          ],
+          "raw": "the letter m letter",
+          "canon": "the letter m",
+          "log_prob": -0.08797458559274673
+        },
+        {
+          "ids": [
+            2,
+            175,
+            271,
+            175
+          ],
+          "raw": "the letter m letter",
+          "canon": "the letter m",
+          "log_prob": -0.08797458559274673
+        }
+      ],
+      "vote_counts": {
+        "the letter m": 10
+      }
+    },
+    {
+      "riddle": "what goes up but never comes down",
+      "gold": "age",
+      "gold_canon": "age",
+      "k1_pred": "an umbrella",
+      "k1_correct": false,
+      "k10_pred": "an umbrella",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            283,
+            393,
+            393,
+            393
+          ],
+          "raw": "an umbrella umbrella umbrella",
+          "canon": "an umbrella",
+          "log_prob": -0.13858984410762787
+        },
+        {
+          "ids": [
+            283,
+            393,
+            393,
+            393
+          ],
+          "raw": "an umbrella umbrella umbrella",
+          "canon": "an umbrella",
+          "log_prob": -0.13858984410762787
+        },
+        {
+          "ids": [
+            283,
+            393,
+            393,
+            393
+          ],
+          "raw": "an umbrella umbrella umbrella",
+          "canon": "an umbrella",
+          "log_prob": -0.13858984410762787
+        },
+        {
+          "ids": [
+            283,
+            393,
+            393,
+            393
+          ],
+          "raw": "an umbrella umbrella umbrella",
+          "canon": "an umbrella",
+          "log_prob": -0.13858984410762787
+        },
+        {
+          "ids": [
+            283,
+            393,
+            393,
+            393
+          ],
+          "raw": "an umbrella umbrella umbrella",
+          "canon": "an umbrella",
+          "log_prob": -0.13858984410762787
+        },
+        {
+          "ids": [
+            283,
+            393,
+            393,
+            231
+          ],
+          "raw": "an umbrella umbrella cards",
+          "canon": "an umbrella cards",
+          "log_prob": -0.08881846815347672
+        },
+        {
+          "ids": [
+            283,
+            393,
+            393,
+            393
+          ],
+          "raw": "an umbrella umbrella umbrella",
+          "canon": "an umbrella",
+          "log_prob": -0.13858984410762787
+        },
+        {
+          "ids": [
+            283,
+            393,
+            393,
+            231
+          ],
+          "raw": "an umbrella umbrella cards",
+          "canon": "an umbrella cards",
+          "log_prob": -0.08881846815347672
+        },
+        {
+          "ids": [
+            283,
+            393,
+            393,
+            393
+          ],
+          "raw": "an umbrella umbrella umbrella",
+          "canon": "an umbrella",
+          "log_prob": -0.13858984410762787
+        },
+        {
+          "ids": [
+            283,
+            393,
+            393,
+            231
+          ],
+          "raw": "an umbrella umbrella cards",
+          "canon": "an umbrella cards",
+          "log_prob": -0.08881846815347672
+        }
+      ],
+      "vote_counts": {
+        "an umbrella": 7,
+        "an umbrella cards": 3
+      }
+    },
+    {
+      "riddle": "what has legs but doesn't walk",
+      "gold": "a table",
+      "gold_canon": "a table",
+      "k1_pred": "a chair cards",
+      "k1_correct": false,
+      "k10_pred": "a chair cards",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            455,
+            455,
+            231
+          ],
+          "raw": "a chair chair cards",
+          "canon": "a chair cards",
+          "log_prob": -0.01523642148822546
+        },
+        {
+          "ids": [
+            21,
+            455,
+            455,
+            231
+          ],
+          "raw": "a chair chair cards",
+          "canon": "a chair cards",
+          "log_prob": -0.01523642148822546
+        },
+        {
+          "ids": [
+            21,
+            455,
+            455,
+            231
+          ],
+          "raw": "a chair chair cards",
+          "canon": "a chair cards",
+          "log_prob": -0.01523642148822546
+        },
+        {
+          "ids": [
+            21,
+            455,
+            455,
+            231
+          ],
+          "raw": "a chair chair cards",
+          "canon": "a chair cards",
+          "log_prob": -0.01523642148822546
+        },
+        {
+          "ids": [
+            21,
+            455,
+            455,
+            231
+          ],
+          "raw": "a chair chair cards",
+          "canon": "a chair cards",
+          "log_prob": -0.01523642148822546
+        },
+        {
+          "ids": [
+            21,
+            455,
+            455,
+            231
+          ],
+          "raw": "a chair chair cards",
+          "canon": "a chair cards",
+          "log_prob": -0.01523642148822546
+        },
+        {
+          "ids": [
+            21,
+            455,
+            455,
+            231
+          ],
+          "raw": "a chair chair cards",
+          "canon": "a chair cards",
+          "log_prob": -0.01523642148822546
+        },
+        {
+          "ids": [
+            21,
+            455,
+            455,
+            231
+          ],
+          "raw": "a chair chair cards",
+          "canon": "a chair cards",
+          "log_prob": -0.01523642148822546
+        },
+        {
+          "ids": [
+            21,
+            455,
+            455,
+            231
+          ],
+          "raw": "a chair chair cards",
+          "canon": "a chair cards",
+          "log_prob": -0.01523642148822546
+        },
+        {
+          "ids": [
+            21,
+            455,
+            455,
+            231
+          ],
+          "raw": "a chair chair cards",
+          "canon": "a chair cards",
+          "log_prob": -0.01523642148822546
+        }
+      ],
+      "vote_counts": {
+        "a chair cards": 10
+      }
+    },
+    {
+      "riddle": "i'm full of holes but i still hold water what am i",
+      "gold": "a sponge",
+      "gold_canon": "a sponge",
+      "k1_pred": "a sponge cards",
+      "k1_correct": false,
+      "k10_pred": "a sponge cards",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            215,
+            215,
+            231
+          ],
+          "raw": "a sponge sponge cards",
+          "canon": "a sponge cards",
+          "log_prob": -0.001027644844725728
+        },
+        {
+          "ids": [
+            21,
+            215,
+            215,
+            231
+          ],
+          "raw": "a sponge sponge cards",
+          "canon": "a sponge cards",
+          "log_prob": -0.001027644844725728
+        },
+        {
+          "ids": [
+            21,
+            215,
+            215,
+            231
+          ],
+          "raw": "a sponge sponge cards",
+          "canon": "a sponge cards",
+          "log_prob": -0.001027644844725728
+        },
+        {
+          "ids": [
+            21,
+            215,
+            215,
+            231
+          ],
+          "raw": "a sponge sponge cards",
+          "canon": "a sponge cards",
+          "log_prob": -0.001027644844725728
+        },
+        {
+          "ids": [
+            21,
+            215,
+            215,
+            231
+          ],
+          "raw": "a sponge sponge cards",
+          "canon": "a sponge cards",
+          "log_prob": -0.001027644844725728
+        },
+        {
+          "ids": [
+            21,
+            215,
+            215,
+            231
+          ],
+          "raw": "a sponge sponge cards",
+          "canon": "a sponge cards",
+          "log_prob": -0.001027644844725728
+        },
+        {
+          "ids": [
+            21,
+            215,
+            215,
+            231
+          ],
+          "raw": "a sponge sponge cards",
+          "canon": "a sponge cards",
+          "log_prob": -0.001027644844725728
+        },
+        {
+          "ids": [
+            21,
+            215,
+            215,
+            231
+          ],
+          "raw": "a sponge sponge cards",
+          "canon": "a sponge cards",
+          "log_prob": -0.001027644844725728
+        },
+        {
+          "ids": [
+            21,
+            215,
+            215,
+            231
+          ],
+          "raw": "a sponge sponge cards",
+          "canon": "a sponge cards",
+          "log_prob": -0.001027644844725728
+        },
+        {
+          "ids": [
+            21,
+            215,
+            215,
+            231
+          ],
+          "raw": "a sponge sponge cards",
+          "canon": "a sponge cards",
+          "log_prob": -0.001027644844725728
+        }
+      ],
+      "vote_counts": {
+        "a sponge cards": 10
+      }
+    },
+    {
+      "riddle": "what goes up and down but never moves",
+      "gold": "stairs",
+      "gold_canon": "stairs",
+      "k1_pred": "a road of cards",
+      "k1_correct": false,
+      "k10_pred": "a road of cards",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            221,
+            51,
+            231
+          ],
+          "raw": "a road of cards",
+          "canon": "a road of cards",
+          "log_prob": -0.2075609415769577
+        },
+        {
+          "ids": [
+            21,
+            221,
+            51,
+            231
+          ],
+          "raw": "a road of cards",
+          "canon": "a road of cards",
+          "log_prob": -0.2075609415769577
+        },
+        {
+          "ids": [
+            21,
+            221,
+            51,
+            231
+          ],
+          "raw": "a road of cards",
+          "canon": "a road of cards",
+          "log_prob": -0.2075609415769577
+        },
+        {
+          "ids": [
+            21,
+            221,
+            51,
+            231
+          ],
+          "raw": "a road of cards",
+          "canon": "a road of cards",
+          "log_prob": -0.2075609415769577
+        },
+        {
+          "ids": [
+            21,
+            221,
+            51,
+            231
+          ],
+          "raw": "a road of cards",
+          "canon": "a road of cards",
+          "log_prob": -0.2075609415769577
+        },
+        {
+          "ids": [
+            21,
+            221,
+            51,
+            231
+          ],
+          "raw": "a road of cards",
+          "canon": "a road of cards",
+          "log_prob": -0.2075609415769577
+        },
+        {
+          "ids": [
+            21,
+            221,
+            51,
+            231
+          ],
+          "raw": "a road of cards",
+          "canon": "a road of cards",
+          "log_prob": -0.2075609415769577
+        },
+        {
+          "ids": [
+            21,
+            221,
+            51,
+            231
+          ],
+          "raw": "a road of cards",
+          "canon": "a road of cards",
+          "log_prob": -0.2075609415769577
+        },
+        {
+          "ids": [
+            21,
+            221,
+            51,
+            231
+          ],
+          "raw": "a road of cards",
+          "canon": "a road of cards",
+          "log_prob": -0.2075609415769577
+        },
+        {
+          "ids": [
+            21,
+            221,
+            51,
+            231
+          ],
+          "raw": "a road of cards",
+          "canon": "a road of cards",
+          "log_prob": -0.2075609415769577
+        }
+      ],
+      "vote_counts": {
+        "a road of cards": 10
+      }
+    },
+    {
+      "riddle": "what has a head a tail is brown and has no legs",
+      "gold": "a <unk>",
+      "gold_canon": "a <unk>",
+      "k1_pred": "a no you",
+      "k1_correct": false,
+      "k10_pred": "a no you",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            15,
+            15,
+            4
+          ],
+          "raw": "a no no you",
+          "canon": "a no you",
+          "log_prob": -5.267245292663574
+        },
+        {
+          "ids": [
+            21,
+            15,
+            15,
+            4
+          ],
+          "raw": "a no no you",
+          "canon": "a no you",
+          "log_prob": -5.267245292663574
+        },
+        {
+          "ids": [
+            21,
+            15,
+            15,
+            4
+          ],
+          "raw": "a no no you",
+          "canon": "a no you",
+          "log_prob": -5.267245292663574
+        },
+        {
+          "ids": [
+            21,
+            15,
+            15,
+            4
+          ],
+          "raw": "a no no you",
+          "canon": "a no you",
+          "log_prob": -5.267245292663574
+        },
+        {
+          "ids": [
+            21,
+            15,
+            15,
+            4
+          ],
+          "raw": "a no no you",
+          "canon": "a no you",
+          "log_prob": -5.267245292663574
+        },
+        {
+          "ids": [
+            21,
+            15,
+            15,
+            4
+          ],
+          "raw": "a no no you",
+          "canon": "a no you",
+          "log_prob": -5.267245292663574
+        },
+        {
+          "ids": [
+            21,
+            15,
+            15,
+            4
+          ],
+          "raw": "a no no you",
+          "canon": "a no you",
+          "log_prob": -5.267245292663574
+        },
+        {
+          "ids": [
+            21,
+            15,
+            15,
+            4
+          ],
+          "raw": "a no no you",
+          "canon": "a no you",
+          "log_prob": -5.267245292663574
+        },
+        {
+          "ids": [
+            21,
+            15,
+            15,
+            4
+          ],
+          "raw": "a no no you",
+          "canon": "a no you",
+          "log_prob": -5.267245292663574
+        },
+        {
+          "ids": [
+            21,
+            15,
+            15,
+            4
+          ],
+          "raw": "a no no you",
+          "canon": "a no you",
+          "log_prob": -5.267245292663574
+        }
+      ],
+      "vote_counts": {
+        "a no you": 10
+      }
+    },
+    {
+      "riddle": "what gets wetter as it dries",
+      "gold": "a towel",
+      "gold_canon": "a towel",
+      "k1_pred": "a towel cards",
+      "k1_correct": false,
+      "k10_pred": "a towel cards",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            60,
+            60,
+            231
+          ],
+          "raw": "a towel towel cards",
+          "canon": "a towel cards",
+          "log_prob": -0.027557430788874626
+        },
+        {
+          "ids": [
+            21,
+            60,
+            60,
+            231
+          ],
+          "raw": "a towel towel cards",
+          "canon": "a towel cards",
+          "log_prob": -0.027557430788874626
+        },
+        {
+          "ids": [
+            21,
+            60,
+            60,
+            231
+          ],
+          "raw": "a towel towel cards",
+          "canon": "a towel cards",
+          "log_prob": -0.027557430788874626
+        },
+        {
+          "ids": [
+            21,
+            60,
+            60,
+            231
+          ],
+          "raw": "a towel towel cards",
+          "canon": "a towel cards",
+          "log_prob": -0.027557430788874626
+        },
+        {
+          "ids": [
+            21,
+            60,
+            60,
+            231
+          ],
+          "raw": "a towel towel cards",
+          "canon": "a towel cards",
+          "log_prob": -0.027557430788874626
+        },
+        {
+          "ids": [
+            21,
+            60,
+            60,
+            231
+          ],
+          "raw": "a towel towel cards",
+          "canon": "a towel cards",
+          "log_prob": -0.027557430788874626
+        },
+        {
+          "ids": [
+            21,
+            60,
+            60,
+            231
+          ],
+          "raw": "a towel towel cards",
+          "canon": "a towel cards",
+          "log_prob": -0.027557430788874626
+        },
+        {
+          "ids": [
+            21,
+            60,
+            60,
+            231
+          ],
+          "raw": "a towel towel cards",
+          "canon": "a towel cards",
+          "log_prob": -0.027557430788874626
+        },
+        {
+          "ids": [
+            21,
+            60,
+            60,
+            231
+          ],
+          "raw": "a towel towel cards",
+          "canon": "a towel cards",
+          "log_prob": -0.027557430788874626
+        },
+        {
+          "ids": [
+            21,
+            60,
+            60,
+            231
+          ],
+          "raw": "a towel towel cards",
+          "canon": "a towel cards",
+          "log_prob": -0.027557430788874626
+        }
+      ],
+      "vote_counts": {
+        "a towel cards": 10
+      }
+    },
+    {
+      "riddle": "what starts with 'e' ends with 'e' and contains one letter",
+      "gold": "an envelope",
+      "gold_canon": "an envelope",
+      "k1_pred": "an envelope cards",
+      "k1_correct": false,
+      "k10_pred": "an envelope cards",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            283,
+            284,
+            284,
+            231
+          ],
+          "raw": "an envelope envelope cards",
+          "canon": "an envelope cards",
+          "log_prob": -0.08372873812913895
+        },
+        {
+          "ids": [
+            283,
+            284,
+            284,
+            231
+          ],
+          "raw": "an envelope envelope cards",
+          "canon": "an envelope cards",
+          "log_prob": -0.08372873812913895
+        },
+        {
+          "ids": [
+            283,
+            284,
+            284,
+            231
+          ],
+          "raw": "an envelope envelope cards",
+          "canon": "an envelope cards",
+          "log_prob": -0.08372873812913895
+        },
+        {
+          "ids": [
+            283,
+            284,
+            284,
+            231
+          ],
+          "raw": "an envelope envelope cards",
+          "canon": "an envelope cards",
+          "log_prob": -0.08372873812913895
+        },
+        {
+          "ids": [
+            283,
+            284,
+            284,
+            231
+          ],
+          "raw": "an envelope envelope cards",
+          "canon": "an envelope cards",
+          "log_prob": -0.08372873812913895
+        },
+        {
+          "ids": [
+            283,
+            284,
+            284,
+            231
+          ],
+          "raw": "an envelope envelope cards",
+          "canon": "an envelope cards",
+          "log_prob": -0.08372873812913895
+        },
+        {
+          "ids": [
+            283,
+            284,
+            284,
+            231
+          ],
+          "raw": "an envelope envelope cards",
+          "canon": "an envelope cards",
+          "log_prob": -0.08372873812913895
+        },
+        {
+          "ids": [
+            283,
+            284,
+            284,
+            231
+          ],
+          "raw": "an envelope envelope cards",
+          "canon": "an envelope cards",
+          "log_prob": -0.08372873812913895
+        },
+        {
+          "ids": [
+            283,
+            284,
+            284,
+            231
+          ],
+          "raw": "an envelope envelope cards",
+          "canon": "an envelope cards",
+          "log_prob": -0.08372873812913895
+        },
+        {
+          "ids": [
+            283,
+            284,
+            284,
+            231
+          ],
+          "raw": "an envelope envelope cards",
+          "canon": "an envelope cards",
+          "log_prob": -0.08372873812913895
+        }
+      ],
+      "vote_counts": {
+        "an envelope cards": 10
+      }
+    },
+    {
+      "riddle": "what runs but never walks has a mouth but never talks has a head but never weeps has a bed but never sleeps",
+      "gold": "a river",
+      "gold_canon": "a river",
+      "k1_pred": "a river",
+      "k1_correct": true,
+      "k10_pred": "a river",
+      "k10_correct": true,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            238,
+            238,
+            238
+          ],
+          "raw": "a river river river",
+          "canon": "a river",
+          "log_prob": -0.024854645133018494
+        },
+        {
+          "ids": [
+            21,
+            238,
+            238,
+            238
+          ],
+          "raw": "a river river river",
+          "canon": "a river",
+          "log_prob": -0.024854645133018494
+        },
+        {
+          "ids": [
+            21,
+            238,
+            238,
+            238
+          ],
+          "raw": "a river river river",
+          "canon": "a river",
+          "log_prob": -0.024854645133018494
+        },
+        {
+          "ids": [
+            21,
+            238,
+            238,
+            238
+          ],
+          "raw": "a river river river",
+          "canon": "a river",
+          "log_prob": -0.024854645133018494
+        },
+        {
+          "ids": [
+            21,
+            238,
+            238,
+            238
+          ],
+          "raw": "a river river river",
+          "canon": "a river",
+          "log_prob": -0.024854645133018494
+        },
+        {
+          "ids": [
+            21,
+            238,
+            238,
+            238
+          ],
+          "raw": "a river river river",
+          "canon": "a river",
+          "log_prob": -0.024854645133018494
+        },
+        {
+          "ids": [
+            21,
+            238,
+            238,
+            238
+          ],
+          "raw": "a river river river",
+          "canon": "a river",
+          "log_prob": -0.024854645133018494
+        },
+        {
+          "ids": [
+            21,
+            238,
+            238,
+            238
+          ],
+          "raw": "a river river river",
+          "canon": "a river",
+          "log_prob": -0.024854645133018494
+        },
+        {
+          "ids": [
+            21,
+            238,
+            238,
+            238
+          ],
+          "raw": "a river river river",
+          "canon": "a river",
+          "log_prob": -0.024854645133018494
+        },
+        {
+          "ids": [
+            21,
+            238,
+            238,
+            238
+          ],
+          "raw": "a river river river",
+          "canon": "a river",
+          "log_prob": -0.024854645133018494
+        }
+      ],
+      "vote_counts": {
+        "a river": 10
+      }
+    },
+    {
+      "riddle": "what has four eyes but can't see",
+      "gold": "<unk>",
+      "gold_canon": "<unk>",
+      "k1_pred": "a table in cards",
+      "k1_correct": false,
+      "k10_pred": "a table in cards",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            197,
+            32,
+            231
+          ],
+          "raw": "a table in cards",
+          "canon": "a table in cards",
+          "log_prob": -1.8811767101287842
+        },
+        {
+          "ids": [
+            21,
+            197,
+            32,
+            231
+          ],
+          "raw": "a table in cards",
+          "canon": "a table in cards",
+          "log_prob": -1.8811767101287842
+        },
+        {
+          "ids": [
+            21,
+            197,
+            32,
+            231
+          ],
+          "raw": "a table in cards",
+          "canon": "a table in cards",
+          "log_prob": -1.8811767101287842
+        },
+        {
+          "ids": [
+            21,
+            197,
+            51,
+            231
+          ],
+          "raw": "a table of cards",
+          "canon": "a table of cards",
+          "log_prob": -0.29642459750175476
+        },
+        {
+          "ids": [
+            21,
+            197,
+            51,
+            231
+          ],
+          "raw": "a table of cards",
+          "canon": "a table of cards",
+          "log_prob": -0.29642459750175476
+        },
+        {
+          "ids": [
+            21,
+            197,
+            32,
+            231
+          ],
+          "raw": "a table in cards",
+          "canon": "a table in cards",
+          "log_prob": -1.8811767101287842
+        },
+        {
+          "ids": [
+            21,
+            197,
+            32,
+            231
+          ],
+          "raw": "a table in cards",
+          "canon": "a table in cards",
+          "log_prob": -1.8811767101287842
+        },
+        {
+          "ids": [
+            21,
+            197,
+            32,
+            231
+          ],
+          "raw": "a table in cards",
+          "canon": "a table in cards",
+          "log_prob": -1.8811767101287842
+        },
+        {
+          "ids": [
+            21,
+            197,
+            32,
+            231
+          ],
+          "raw": "a table in cards",
+          "canon": "a table in cards",
+          "log_prob": -1.8811767101287842
+        },
+        {
+          "ids": [
+            21,
+            197,
+            51,
+            231
+          ],
+          "raw": "a table of cards",
+          "canon": "a table of cards",
+          "log_prob": -0.29642459750175476
+        }
+      ],
+      "vote_counts": {
+        "a table in cards": 7,
+        "a table of cards": 3
+      }
+    },
+    {
+      "riddle": "what can you hold in your right hand but not in your left",
+      "gold": "your left hand",
+      "gold_canon": "your left hand",
+      "k1_pred": "your right hand",
+      "k1_correct": false,
+      "k10_pred": "your right hand",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            203,
+            150,
+            388,
+            150
+          ],
+          "raw": "your right hand right",
+          "canon": "your right hand",
+          "log_prob": -0.8275323510169983
+        },
+        {
+          "ids": [
+            203,
+            150,
+            388,
+            150
+          ],
+          "raw": "your right hand right",
+          "canon": "your right hand",
+          "log_prob": -0.8275323510169983
+        },
+        {
+          "ids": [
+            203,
+            150,
+            388,
+            150
+          ],
+          "raw": "your right hand right",
+          "canon": "your right hand",
+          "log_prob": -0.8275323510169983
+        },
+        {
+          "ids": [
+            203,
+            150,
+            388,
+            150
+          ],
+          "raw": "your right hand right",
+          "canon": "your right hand",
+          "log_prob": -0.8275323510169983
+        },
+        {
+          "ids": [
+            203,
+            150,
+            388,
+            150
+          ],
+          "raw": "your right hand right",
+          "canon": "your right hand",
+          "log_prob": -0.8275323510169983
+        },
+        {
+          "ids": [
+            203,
+            150,
+            388,
+            150
+          ],
+          "raw": "your right hand right",
+          "canon": "your right hand",
+          "log_prob": -0.8275323510169983
+        },
+        {
+          "ids": [
+            203,
+            150,
+            388,
+            150
+          ],
+          "raw": "your right hand right",
+          "canon": "your right hand",
+          "log_prob": -0.8275323510169983
+        },
+        {
+          "ids": [
+            203,
+            150,
+            388,
+            150
+          ],
+          "raw": "your right hand right",
+          "canon": "your right hand",
+          "log_prob": -0.8275323510169983
+        },
+        {
+          "ids": [
+            203,
+            150,
+            388,
+            150
+          ],
+          "raw": "your right hand right",
+          "canon": "your right hand",
+          "log_prob": -0.8275323510169983
+        },
+        {
+          "ids": [
+            203,
+            150,
+            388,
+            150
+          ],
+          "raw": "your right hand right",
+          "canon": "your right hand",
+          "log_prob": -0.8275323510169983
+        }
+      ],
+      "vote_counts": {
+        "your right hand": 10
+      }
+    },
+    {
+      "riddle": "what's made of water but if you put it into water it will die",
+      "gold": "an <unk> <unk>",
+      "gold_canon": "an <unk>",
+      "k1_pred": "a no in",
+      "k1_correct": false,
+      "k10_pred": "a no in",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            15,
+            32,
+            15
+          ],
+          "raw": "a no in no",
+          "canon": "a no in",
+          "log_prob": -5.199547290802002
+        },
+        {
+          "ids": [
+            21,
+            15,
+            32,
+            15
+          ],
+          "raw": "a no in no",
+          "canon": "a no in",
+          "log_prob": -5.199547290802002
+        },
+        {
+          "ids": [
+            21,
+            15,
+            32,
+            15
+          ],
+          "raw": "a no in no",
+          "canon": "a no in",
+          "log_prob": -5.199547290802002
+        },
+        {
+          "ids": [
+            21,
+            15,
+            32,
+            15
+          ],
+          "raw": "a no in no",
+          "canon": "a no in",
+          "log_prob": -5.199547290802002
+        },
+        {
+          "ids": [
+            21,
+            15,
+            32,
+            15
+          ],
+          "raw": "a no in no",
+          "canon": "a no in",
+          "log_prob": -5.199547290802002
+        },
+        {
+          "ids": [
+            21,
+            15,
+            32,
+            15
+          ],
+          "raw": "a no in no",
+          "canon": "a no in",
+          "log_prob": -5.199547290802002
+        },
+        {
+          "ids": [
+            21,
+            15,
+            32,
+            15
+          ],
+          "raw": "a no in no",
+          "canon": "a no in",
+          "log_prob": -5.199547290802002
+        },
+        {
+          "ids": [
+            21,
+            15,
+            32,
+            15
+          ],
+          "raw": "a no in no",
+          "canon": "a no in",
+          "log_prob": -5.199547290802002
+        },
+        {
+          "ids": [
+            21,
+            15,
+            32,
+            15
+          ],
+          "raw": "a no in no",
+          "canon": "a no in",
+          "log_prob": -5.199547290802002
+        },
+        {
+          "ids": [
+            21,
+            15,
+            32,
+            15
+          ],
+          "raw": "a no in no",
+          "canon": "a no in",
+          "log_prob": -5.199547290802002
+        }
+      ],
+      "vote_counts": {
+        "a no in": 10
+      }
+    },
+    {
+      "riddle": "what goes through towns and over hills but never moves",
+      "gold": "a road",
+      "gold_canon": "a road",
+      "k1_pred": "a no in you",
+      "k1_correct": false,
+      "k10_pred": "a no in you",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            15,
+            32,
+            4
+          ],
+          "raw": "a no in you",
+          "canon": "a no in you",
+          "log_prob": -5.403952598571777
+        },
+        {
+          "ids": [
+            21,
+            15,
+            32,
+            4
+          ],
+          "raw": "a no in you",
+          "canon": "a no in you",
+          "log_prob": -5.403952598571777
+        },
+        {
+          "ids": [
+            21,
+            15,
+            32,
+            4
+          ],
+          "raw": "a no in you",
+          "canon": "a no in you",
+          "log_prob": -5.403952598571777
+        },
+        {
+          "ids": [
+            21,
+            15,
+            32,
+            4
+          ],
+          "raw": "a no in you",
+          "canon": "a no in you",
+          "log_prob": -5.403952598571777
+        },
+        {
+          "ids": [
+            21,
+            15,
+            32,
+            4
+          ],
+          "raw": "a no in you",
+          "canon": "a no in you",
+          "log_prob": -5.403952598571777
+        },
+        {
+          "ids": [
+            21,
+            15,
+            32,
+            4
+          ],
+          "raw": "a no in you",
+          "canon": "a no in you",
+          "log_prob": -5.403952598571777
+        },
+        {
+          "ids": [
+            21,
+            15,
+            32,
+            4
+          ],
+          "raw": "a no in you",
+          "canon": "a no in you",
+          "log_prob": -5.403952598571777
+        },
+        {
+          "ids": [
+            21,
+            15,
+            32,
+            4
+          ],
+          "raw": "a no in you",
+          "canon": "a no in you",
+          "log_prob": -5.403952598571777
+        },
+        {
+          "ids": [
+            21,
+            15,
+            32,
+            4
+          ],
+          "raw": "a no in you",
+          "canon": "a no in you",
+          "log_prob": -5.403952598571777
+        },
+        {
+          "ids": [
+            21,
+            15,
+            32,
+            4
+          ],
+          "raw": "a no in you",
+          "canon": "a no in you",
+          "log_prob": -5.403952598571777
+        }
+      ],
+      "vote_counts": {
+        "a no in you": 10
+      }
+    },
+    {
+      "riddle": "what can you hold without ever touching or using your hands",
+      "gold": "your breath",
+      "gold_canon": "your breath",
+      "k1_pred": "your can you",
+      "k1_correct": false,
+      "k10_pred": "your can you",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            203,
+            28,
+            28,
+            4
+          ],
+          "raw": "your can can you",
+          "canon": "your can you",
+          "log_prob": -5.275448799133301
+        },
+        {
+          "ids": [
+            203,
+            28,
+            28,
+            4
+          ],
+          "raw": "your can can you",
+          "canon": "your can you",
+          "log_prob": -5.275448799133301
+        },
+        {
+          "ids": [
+            203,
+            28,
+            28,
+            4
+          ],
+          "raw": "your can can you",
+          "canon": "your can you",
+          "log_prob": -5.275448799133301
+        },
+        {
+          "ids": [
+            203,
+            28,
+            28,
+            4
+          ],
+          "raw": "your can can you",
+          "canon": "your can you",
+          "log_prob": -5.275448799133301
+        },
+        {
+          "ids": [
+            203,
+            28,
+            28,
+            4
+          ],
+          "raw": "your can can you",
+          "canon": "your can you",
+          "log_prob": -5.275448799133301
+        },
+        {
+          "ids": [
+            203,
+            28,
+            28,
+            4
+          ],
+          "raw": "your can can you",
+          "canon": "your can you",
+          "log_prob": -5.275448799133301
+        },
+        {
+          "ids": [
+            203,
+            28,
+            28,
+            4
+          ],
+          "raw": "your can can you",
+          "canon": "your can you",
+          "log_prob": -5.275448799133301
+        },
+        {
+          "ids": [
+            203,
+            28,
+            28,
+            4
+          ],
+          "raw": "your can can you",
+          "canon": "your can you",
+          "log_prob": -5.275448799133301
+        },
+        {
+          "ids": [
+            203,
+            28,
+            28,
+            4
+          ],
+          "raw": "your can can you",
+          "canon": "your can you",
+          "log_prob": -5.275448799133301
+        },
+        {
+          "ids": [
+            203,
+            28,
+            28,
+            4
+          ],
+          "raw": "your can can you",
+          "canon": "your can you",
+          "log_prob": -5.275448799133301
+        }
+      ],
+      "vote_counts": {
+        "your can you": 10
+      }
+    },
+    {
+      "riddle": "what has cities but no houses forests but no trees rivers but no water",
+      "gold": "a map",
+      "gold_canon": "a map",
+      "k1_pred": "a map",
+      "k1_correct": true,
+      "k10_pred": "a map",
+      "k10_correct": true,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            22,
+            22,
+            22
+          ],
+          "raw": "a map map map",
+          "canon": "a map",
+          "log_prob": -0.06897974014282227
+        },
+        {
+          "ids": [
+            21,
+            22,
+            22,
+            22
+          ],
+          "raw": "a map map map",
+          "canon": "a map",
+          "log_prob": -0.06897974014282227
+        },
+        {
+          "ids": [
+            21,
+            22,
+            22,
+            231
+          ],
+          "raw": "a map map cards",
+          "canon": "a map cards",
+          "log_prob": -0.09956211596727371
+        },
+        {
+          "ids": [
+            21,
+            22,
+            22,
+            22
+          ],
+          "raw": "a map map map",
+          "canon": "a map",
+          "log_prob": -0.06897974014282227
+        },
+        {
+          "ids": [
+            21,
+            22,
+            22,
+            22
+          ],
+          "raw": "a map map map",
+          "canon": "a map",
+          "log_prob": -0.06897974014282227
+        },
+        {
+          "ids": [
+            21,
+            22,
+            22,
+            22
+          ],
+          "raw": "a map map map",
+          "canon": "a map",
+          "log_prob": -0.06897974014282227
+        },
+        {
+          "ids": [
+            21,
+            22,
+            22,
+            22
+          ],
+          "raw": "a map map map",
+          "canon": "a map",
+          "log_prob": -0.06897974014282227
+        },
+        {
+          "ids": [
+            21,
+            22,
+            22,
+            22
+          ],
+          "raw": "a map map map",
+          "canon": "a map",
+          "log_prob": -0.06897974014282227
+        },
+        {
+          "ids": [
+            21,
+            22,
+            22,
+            22
+          ],
+          "raw": "a map map map",
+          "canon": "a map",
+          "log_prob": -0.06897974014282227
+        },
+        {
+          "ids": [
+            21,
+            22,
+            22,
+            231
+          ],
+          "raw": "a map map cards",
+          "canon": "a map cards",
+          "log_prob": -0.09956211596727371
+        }
+      ],
+      "vote_counts": {
+        "a map": 8,
+        "a map cards": 2
+      }
+    },
+    {
+      "riddle": "what can you serve but never eat",
+      "gold": "a <unk> ball",
+      "gold_canon": "a <unk> ball",
+      "k1_pred": "a keys what cards",
+      "k1_correct": false,
+      "k10_pred": "a keys what cards",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            24,
+            8,
+            231
+          ],
+          "raw": "a keys what cards",
+          "canon": "a keys what cards",
+          "log_prob": -3.244248390197754
+        },
+        {
+          "ids": [
+            21,
+            24,
+            8,
+            231
+          ],
+          "raw": "a keys what cards",
+          "canon": "a keys what cards",
+          "log_prob": -3.244248390197754
+        },
+        {
+          "ids": [
+            21,
+            24,
+            8,
+            231
+          ],
+          "raw": "a keys what cards",
+          "canon": "a keys what cards",
+          "log_prob": -3.244248390197754
+        },
+        {
+          "ids": [
+            21,
+            24,
+            8,
+            231
+          ],
+          "raw": "a keys what cards",
+          "canon": "a keys what cards",
+          "log_prob": -3.244248390197754
+        },
+        {
+          "ids": [
+            21,
+            24,
+            8,
+            231
+          ],
+          "raw": "a keys what cards",
+          "canon": "a keys what cards",
+          "log_prob": -3.244248390197754
+        },
+        {
+          "ids": [
+            21,
+            24,
+            8,
+            231
+          ],
+          "raw": "a keys what cards",
+          "canon": "a keys what cards",
+          "log_prob": -3.244248390197754
+        },
+        {
+          "ids": [
+            21,
+            24,
+            8,
+            231
+          ],
+          "raw": "a keys what cards",
+          "canon": "a keys what cards",
+          "log_prob": -3.244248390197754
+        },
+        {
+          "ids": [
+            21,
+            24,
+            8,
+            231
+          ],
+          "raw": "a keys what cards",
+          "canon": "a keys what cards",
+          "log_prob": -3.244248390197754
+        },
+        {
+          "ids": [
+            21,
+            24,
+            8,
+            231
+          ],
+          "raw": "a keys what cards",
+          "canon": "a keys what cards",
+          "log_prob": -3.244248390197754
+        },
+        {
+          "ids": [
+            21,
+            24,
+            8,
+            231
+          ],
+          "raw": "a keys what cards",
+          "canon": "a keys what cards",
+          "log_prob": -3.244248390197754
+        }
+      ],
+      "vote_counts": {
+        "a keys what cards": 10
+      }
+    },
+    {
+      "riddle": "what can you hear but not touch or see",
+      "gold": "<unk>",
+      "gold_canon": "<unk>",
+      "k1_pred": "a promise of cards",
+      "k1_correct": false,
+      "k10_pred": "a promise of cards",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            133,
+            51,
+            231
+          ],
+          "raw": "a promise of cards",
+          "canon": "a promise of cards",
+          "log_prob": -0.2651742994785309
+        },
+        {
+          "ids": [
+            21,
+            133,
+            51,
+            231
+          ],
+          "raw": "a promise of cards",
+          "canon": "a promise of cards",
+          "log_prob": -0.2651742994785309
+        },
+        {
+          "ids": [
+            21,
+            133,
+            51,
+            231
+          ],
+          "raw": "a promise of cards",
+          "canon": "a promise of cards",
+          "log_prob": -0.2651742994785309
+        },
+        {
+          "ids": [
+            21,
+            133,
+            51,
+            231
+          ],
+          "raw": "a promise of cards",
+          "canon": "a promise of cards",
+          "log_prob": -0.2651742994785309
+        },
+        {
+          "ids": [
+            21,
+            133,
+            51,
+            231
+          ],
+          "raw": "a promise of cards",
+          "canon": "a promise of cards",
+          "log_prob": -0.2651742994785309
+        },
+        {
+          "ids": [
+            21,
+            133,
+            51,
+            231
+          ],
+          "raw": "a promise of cards",
+          "canon": "a promise of cards",
+          "log_prob": -0.2651742994785309
+        },
+        {
+          "ids": [
+            21,
+            133,
+            51,
+            231
+          ],
+          "raw": "a promise of cards",
+          "canon": "a promise of cards",
+          "log_prob": -0.2651742994785309
+        },
+        {
+          "ids": [
+            21,
+            133,
+            51,
+            231
+          ],
+          "raw": "a promise of cards",
+          "canon": "a promise of cards",
+          "log_prob": -0.2651742994785309
+        },
+        {
+          "ids": [
+            21,
+            133,
+            51,
+            231
+          ],
+          "raw": "a promise of cards",
+          "canon": "a promise of cards",
+          "log_prob": -0.2651742994785309
+        },
+        {
+          "ids": [
+            21,
+            133,
+            51,
+            231
+          ],
+          "raw": "a promise of cards",
+          "canon": "a promise of cards",
+          "log_prob": -0.2651742994785309
+        }
+      ],
+      "vote_counts": {
+        "a promise of cards": 10
+      }
+    },
+    {
+      "riddle": "what can bark but has no bite",
+      "gold": "a tree",
+      "gold_canon": "a tree",
+      "k1_pred": "a tree cards",
+      "k1_correct": false,
+      "k10_pred": "a tree cards",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            195,
+            195,
+            231
+          ],
+          "raw": "a tree tree cards",
+          "canon": "a tree cards",
+          "log_prob": -0.006039245054125786
+        },
+        {
+          "ids": [
+            21,
+            195,
+            195,
+            231
+          ],
+          "raw": "a tree tree cards",
+          "canon": "a tree cards",
+          "log_prob": -0.006039245054125786
+        },
+        {
+          "ids": [
+            21,
+            195,
+            195,
+            231
+          ],
+          "raw": "a tree tree cards",
+          "canon": "a tree cards",
+          "log_prob": -0.006039245054125786
+        },
+        {
+          "ids": [
+            21,
+            195,
+            195,
+            231
+          ],
+          "raw": "a tree tree cards",
+          "canon": "a tree cards",
+          "log_prob": -0.006039245054125786
+        },
+        {
+          "ids": [
+            21,
+            195,
+            195,
+            231
+          ],
+          "raw": "a tree tree cards",
+          "canon": "a tree cards",
+          "log_prob": -0.006039245054125786
+        },
+        {
+          "ids": [
+            21,
+            195,
+            195,
+            231
+          ],
+          "raw": "a tree tree cards",
+          "canon": "a tree cards",
+          "log_prob": -0.006039245054125786
+        },
+        {
+          "ids": [
+            21,
+            195,
+            195,
+            231
+          ],
+          "raw": "a tree tree cards",
+          "canon": "a tree cards",
+          "log_prob": -0.006039245054125786
+        },
+        {
+          "ids": [
+            21,
+            195,
+            195,
+            231
+          ],
+          "raw": "a tree tree cards",
+          "canon": "a tree cards",
+          "log_prob": -0.006039245054125786
+        },
+        {
+          "ids": [
+            21,
+            195,
+            195,
+            231
+          ],
+          "raw": "a tree tree cards",
+          "canon": "a tree cards",
+          "log_prob": -0.006039245054125786
+        },
+        {
+          "ids": [
+            21,
+            195,
+            195,
+            231
+          ],
+          "raw": "a tree tree cards",
+          "canon": "a tree cards",
+          "log_prob": -0.006039245054125786
+        }
+      ],
+      "vote_counts": {
+        "a tree cards": 10
+      }
+    },
+    {
+      "riddle": "what can run but has no legs",
+      "gold": "a river",
+      "gold_canon": "a river",
+      "k1_pred": "a nose of cards",
+      "k1_correct": false,
+      "k10_pred": "a nose of cards",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            323,
+            51,
+            231
+          ],
+          "raw": "a nose of cards",
+          "canon": "a nose of cards",
+          "log_prob": -0.08239415287971497
+        },
+        {
+          "ids": [
+            21,
+            323,
+            51,
+            231
+          ],
+          "raw": "a nose of cards",
+          "canon": "a nose of cards",
+          "log_prob": -0.08239415287971497
+        },
+        {
+          "ids": [
+            21,
+            323,
+            51,
+            231
+          ],
+          "raw": "a nose of cards",
+          "canon": "a nose of cards",
+          "log_prob": -0.08239415287971497
+        },
+        {
+          "ids": [
+            21,
+            323,
+            51,
+            231
+          ],
+          "raw": "a nose of cards",
+          "canon": "a nose of cards",
+          "log_prob": -0.08239415287971497
+        },
+        {
+          "ids": [
+            21,
+            323,
+            51,
+            231
+          ],
+          "raw": "a nose of cards",
+          "canon": "a nose of cards",
+          "log_prob": -0.08239415287971497
+        },
+        {
+          "ids": [
+            21,
+            323,
+            51,
+            231
+          ],
+          "raw": "a nose of cards",
+          "canon": "a nose of cards",
+          "log_prob": -0.08239415287971497
+        },
+        {
+          "ids": [
+            21,
+            323,
+            51,
+            231
+          ],
+          "raw": "a nose of cards",
+          "canon": "a nose of cards",
+          "log_prob": -0.08239415287971497
+        },
+        {
+          "ids": [
+            21,
+            323,
+            51,
+            231
+          ],
+          "raw": "a nose of cards",
+          "canon": "a nose of cards",
+          "log_prob": -0.08239415287971497
+        },
+        {
+          "ids": [
+            21,
+            323,
+            51,
+            231
+          ],
+          "raw": "a nose of cards",
+          "canon": "a nose of cards",
+          "log_prob": -0.08239415287971497
+        },
+        {
+          "ids": [
+            21,
+            323,
+            51,
+            231
+          ],
+          "raw": "a nose of cards",
+          "canon": "a nose of cards",
+          "log_prob": -0.08239415287971497
+        }
+      ],
+      "vote_counts": {
+        "a nose of cards": 10
+      }
+    },
+    {
+      "riddle": "what has a bank but no money",
+      "gold": "a river",
+      "gold_canon": "a river",
+      "k1_pred": "a river cards",
+      "k1_correct": false,
+      "k10_pred": "a river cards",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            238,
+            238,
+            231
+          ],
+          "raw": "a river river cards",
+          "canon": "a river cards",
+          "log_prob": -0.10494939237833023
+        },
+        {
+          "ids": [
+            21,
+            238,
+            238,
+            238
+          ],
+          "raw": "a river river river",
+          "canon": "a river",
+          "log_prob": -0.04808615520596504
+        },
+        {
+          "ids": [
+            21,
+            238,
+            238,
+            231
+          ],
+          "raw": "a river river cards",
+          "canon": "a river cards",
+          "log_prob": -0.10494939237833023
+        },
+        {
+          "ids": [
+            21,
+            238,
+            238,
+            231
+          ],
+          "raw": "a river river cards",
+          "canon": "a river cards",
+          "log_prob": -0.10494939237833023
+        },
+        {
+          "ids": [
+            21,
+            238,
+            238,
+            238
+          ],
+          "raw": "a river river river",
+          "canon": "a river",
+          "log_prob": -0.04808615520596504
+        },
+        {
+          "ids": [
+            21,
+            238,
+            238,
+            238
+          ],
+          "raw": "a river river river",
+          "canon": "a river",
+          "log_prob": -0.04808615520596504
+        },
+        {
+          "ids": [
+            21,
+            238,
+            238,
+            231
+          ],
+          "raw": "a river river cards",
+          "canon": "a river cards",
+          "log_prob": -0.10494939237833023
+        },
+        {
+          "ids": [
+            21,
+            238,
+            238,
+            231
+          ],
+          "raw": "a river river cards",
+          "canon": "a river cards",
+          "log_prob": -0.10494939237833023
+        },
+        {
+          "ids": [
+            21,
+            238,
+            238,
+            231
+          ],
+          "raw": "a river river cards",
+          "canon": "a river cards",
+          "log_prob": -0.10494939237833023
+        },
+        {
+          "ids": [
+            21,
+            238,
+            238,
+            238
+          ],
+          "raw": "a river river river",
+          "canon": "a river",
+          "log_prob": -0.04808615520596504
+        }
+      ],
+      "vote_counts": {
+        "a river cards": 6,
+        "a river": 4
+      }
+    },
+    {
+      "riddle": "what can be played but is not a sport or game",
+      "gold": "a <unk> <unk>",
+      "gold_canon": "a <unk>",
+      "k1_pred": "a keys what you",
+      "k1_correct": false,
+      "k10_pred": "a keys what you",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            24,
+            8,
+            4
+          ],
+          "raw": "a keys what you",
+          "canon": "a keys what you",
+          "log_prob": -5.211230278015137
+        },
+        {
+          "ids": [
+            21,
+            24,
+            8,
+            4
+          ],
+          "raw": "a keys what you",
+          "canon": "a keys what you",
+          "log_prob": -5.211230278015137
+        },
+        {
+          "ids": [
+            21,
+            24,
+            8,
+            4
+          ],
+          "raw": "a keys what you",
+          "canon": "a keys what you",
+          "log_prob": -5.211230278015137
+        },
+        {
+          "ids": [
+            21,
+            24,
+            8,
+            4
+          ],
+          "raw": "a keys what you",
+          "canon": "a keys what you",
+          "log_prob": -5.211230278015137
+        },
+        {
+          "ids": [
+            21,
+            24,
+            8,
+            4
+          ],
+          "raw": "a keys what you",
+          "canon": "a keys what you",
+          "log_prob": -5.211230278015137
+        },
+        {
+          "ids": [
+            21,
+            24,
+            8,
+            4
+          ],
+          "raw": "a keys what you",
+          "canon": "a keys what you",
+          "log_prob": -5.211230278015137
+        },
+        {
+          "ids": [
+            21,
+            24,
+            8,
+            4
+          ],
+          "raw": "a keys what you",
+          "canon": "a keys what you",
+          "log_prob": -5.211230278015137
+        },
+        {
+          "ids": [
+            21,
+            24,
+            8,
+            4
+          ],
+          "raw": "a keys what you",
+          "canon": "a keys what you",
+          "log_prob": -5.211230278015137
+        },
+        {
+          "ids": [
+            21,
+            24,
+            8,
+            4
+          ],
+          "raw": "a keys what you",
+          "canon": "a keys what you",
+          "log_prob": -5.211230278015137
+        },
+        {
+          "ids": [
+            21,
+            24,
+            8,
+            4
+          ],
+          "raw": "a keys what you",
+          "canon": "a keys what you",
+          "log_prob": -5.211230278015137
+        }
+      ],
+      "vote_counts": {
+        "a keys what you": 10
+      }
+    },
+    {
+      "riddle": "what has branches but no leaves",
+      "gold": "a bank",
+      "gold_canon": "a bank",
+      "k1_pred": "a bank of cards",
+      "k1_correct": false,
+      "k10_pred": "a bank of cards",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            47,
+            51,
+            231
+          ],
+          "raw": "a bank of cards",
+          "canon": "a bank of cards",
+          "log_prob": -0.5126127004623413
+        },
+        {
+          "ids": [
+            21,
+            47,
+            51,
+            231
+          ],
+          "raw": "a bank of cards",
+          "canon": "a bank of cards",
+          "log_prob": -0.5126127004623413
+        },
+        {
+          "ids": [
+            21,
+            47,
+            51,
+            231
+          ],
+          "raw": "a bank of cards",
+          "canon": "a bank of cards",
+          "log_prob": -0.5126127004623413
+        },
+        {
+          "ids": [
+            21,
+            47,
+            51,
+            231
+          ],
+          "raw": "a bank of cards",
+          "canon": "a bank of cards",
+          "log_prob": -0.5126127004623413
+        },
+        {
+          "ids": [
+            21,
+            47,
+            51,
+            231
+          ],
+          "raw": "a bank of cards",
+          "canon": "a bank of cards",
+          "log_prob": -0.5126127004623413
+        },
+        {
+          "ids": [
+            21,
+            47,
+            51,
+            231
+          ],
+          "raw": "a bank of cards",
+          "canon": "a bank of cards",
+          "log_prob": -0.5126127004623413
+        },
+        {
+          "ids": [
+            21,
+            47,
+            51,
+            231
+          ],
+          "raw": "a bank of cards",
+          "canon": "a bank of cards",
+          "log_prob": -0.5126127004623413
+        },
+        {
+          "ids": [
+            21,
+            47,
+            51,
+            231
+          ],
+          "raw": "a bank of cards",
+          "canon": "a bank of cards",
+          "log_prob": -0.5126127004623413
+        },
+        {
+          "ids": [
+            21,
+            47,
+            51,
+            231
+          ],
+          "raw": "a bank of cards",
+          "canon": "a bank of cards",
+          "log_prob": -0.5126127004623413
+        },
+        {
+          "ids": [
+            21,
+            47,
+            51,
+            231
+          ],
+          "raw": "a bank of cards",
+          "canon": "a bank of cards",
+          "log_prob": -0.5126127004623413
+        }
+      ],
+      "vote_counts": {
+        "a bank of cards": 10
+      }
+    },
+    {
+      "riddle": "what has teeth but cannot bite",
+      "gold": "a comb",
+      "gold_canon": "a comb",
+      "k1_pred": "a comb tree cards",
+      "k1_correct": false,
+      "k10_pred": "a comb tree cards",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            119,
+            195,
+            231
+          ],
+          "raw": "a comb tree cards",
+          "canon": "a comb tree cards",
+          "log_prob": -0.29393577575683594
+        },
+        {
+          "ids": [
+            21,
+            119,
+            195,
+            231
+          ],
+          "raw": "a comb tree cards",
+          "canon": "a comb tree cards",
+          "log_prob": -0.29393577575683594
+        },
+        {
+          "ids": [
+            21,
+            119,
+            195,
+            231
+          ],
+          "raw": "a comb tree cards",
+          "canon": "a comb tree cards",
+          "log_prob": -0.29393577575683594
+        },
+        {
+          "ids": [
+            21,
+            119,
+            195,
+            231
+          ],
+          "raw": "a comb tree cards",
+          "canon": "a comb tree cards",
+          "log_prob": -0.29393577575683594
+        },
+        {
+          "ids": [
+            21,
+            119,
+            195,
+            231
+          ],
+          "raw": "a comb tree cards",
+          "canon": "a comb tree cards",
+          "log_prob": -0.29393577575683594
+        },
+        {
+          "ids": [
+            21,
+            119,
+            195,
+            231
+          ],
+          "raw": "a comb tree cards",
+          "canon": "a comb tree cards",
+          "log_prob": -0.29393577575683594
+        },
+        {
+          "ids": [
+            21,
+            119,
+            195,
+            231
+          ],
+          "raw": "a comb tree cards",
+          "canon": "a comb tree cards",
+          "log_prob": -0.29393577575683594
+        },
+        {
+          "ids": [
+            21,
+            119,
+            195,
+            231
+          ],
+          "raw": "a comb tree cards",
+          "canon": "a comb tree cards",
+          "log_prob": -0.29393577575683594
+        },
+        {
+          "ids": [
+            21,
+            119,
+            195,
+            231
+          ],
+          "raw": "a comb tree cards",
+          "canon": "a comb tree cards",
+          "log_prob": -0.29393577575683594
+        },
+        {
+          "ids": [
+            21,
+            119,
+            195,
+            231
+          ],
+          "raw": "a comb tree cards",
+          "canon": "a comb tree cards",
+          "log_prob": -0.29393577575683594
+        }
+      ],
+      "vote_counts": {
+        "a comb tree cards": 10
+      }
+    },
+    {
+      "riddle": "what has keys but opens no locks",
+      "gold": "a piano",
+      "gold_canon": "a piano",
+      "k1_pred": "a piano",
+      "k1_correct": true,
+      "k10_pred": "a piano",
+      "k10_correct": true,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            135,
+            135,
+            135
+          ],
+          "raw": "a piano piano piano",
+          "canon": "a piano",
+          "log_prob": -0.0047449213452637196
+        },
+        {
+          "ids": [
+            21,
+            135,
+            135,
+            135
+          ],
+          "raw": "a piano piano piano",
+          "canon": "a piano",
+          "log_prob": -0.0047449213452637196
+        },
+        {
+          "ids": [
+            21,
+            135,
+            135,
+            135
+          ],
+          "raw": "a piano piano piano",
+          "canon": "a piano",
+          "log_prob": -0.0047449213452637196
+        },
+        {
+          "ids": [
+            21,
+            135,
+            135,
+            135
+          ],
+          "raw": "a piano piano piano",
+          "canon": "a piano",
+          "log_prob": -0.0047449213452637196
+        },
+        {
+          "ids": [
+            21,
+            135,
+            135,
+            135
+          ],
+          "raw": "a piano piano piano",
+          "canon": "a piano",
+          "log_prob": -0.0047449213452637196
+        },
+        {
+          "ids": [
+            21,
+            135,
+            135,
+            135
+          ],
+          "raw": "a piano piano piano",
+          "canon": "a piano",
+          "log_prob": -0.0047449213452637196
+        },
+        {
+          "ids": [
+            21,
+            135,
+            135,
+            135
+          ],
+          "raw": "a piano piano piano",
+          "canon": "a piano",
+          "log_prob": -0.0047449213452637196
+        },
+        {
+          "ids": [
+            21,
+            135,
+            135,
+            135
+          ],
+          "raw": "a piano piano piano",
+          "canon": "a piano",
+          "log_prob": -0.0047449213452637196
+        },
+        {
+          "ids": [
+            21,
+            135,
+            135,
+            135
+          ],
+          "raw": "a piano piano piano",
+          "canon": "a piano",
+          "log_prob": -0.0047449213452637196
+        },
+        {
+          "ids": [
+            21,
+            135,
+            135,
+            135
+          ],
+          "raw": "a piano piano piano",
+          "canon": "a piano",
+          "log_prob": -0.0047449213452637196
+        }
+      ],
+      "vote_counts": {
+        "a piano": 10
+      }
+    },
+    {
+      "riddle": "what has a face but no eyes hands but no arms",
+      "gold": "a clock",
+      "gold_canon": "a clock",
+      "k1_pred": "a clock cards",
+      "k1_correct": false,
+      "k10_pred": "a clock cards",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            128,
+            128,
+            231
+          ],
+          "raw": "a clock clock cards",
+          "canon": "a clock cards",
+          "log_prob": -0.0025544562377035618
+        },
+        {
+          "ids": [
+            21,
+            128,
+            128,
+            231
+          ],
+          "raw": "a clock clock cards",
+          "canon": "a clock cards",
+          "log_prob": -0.0025544562377035618
+        },
+        {
+          "ids": [
+            21,
+            128,
+            128,
+            231
+          ],
+          "raw": "a clock clock cards",
+          "canon": "a clock cards",
+          "log_prob": -0.0025544562377035618
+        },
+        {
+          "ids": [
+            21,
+            128,
+            128,
+            231
+          ],
+          "raw": "a clock clock cards",
+          "canon": "a clock cards",
+          "log_prob": -0.0025544562377035618
+        },
+        {
+          "ids": [
+            21,
+            128,
+            128,
+            231
+          ],
+          "raw": "a clock clock cards",
+          "canon": "a clock cards",
+          "log_prob": -0.0025544562377035618
+        },
+        {
+          "ids": [
+            21,
+            128,
+            128,
+            231
+          ],
+          "raw": "a clock clock cards",
+          "canon": "a clock cards",
+          "log_prob": -0.0025544562377035618
+        },
+        {
+          "ids": [
+            21,
+            128,
+            128,
+            231
+          ],
+          "raw": "a clock clock cards",
+          "canon": "a clock cards",
+          "log_prob": -0.0025544562377035618
+        },
+        {
+          "ids": [
+            21,
+            128,
+            128,
+            231
+          ],
+          "raw": "a clock clock cards",
+          "canon": "a clock cards",
+          "log_prob": -0.0025544562377035618
+        },
+        {
+          "ids": [
+            21,
+            128,
+            128,
+            231
+          ],
+          "raw": "a clock clock cards",
+          "canon": "a clock cards",
+          "log_prob": -0.0025544562377035618
+        },
+        {
+          "ids": [
+            21,
+            128,
+            128,
+            231
+          ],
+          "raw": "a clock clock cards",
+          "canon": "a clock cards",
+          "log_prob": -0.0025544562377035618
+        }
+      ],
+      "vote_counts": {
+        "a clock cards": 10
+      }
+    },
+    {
+      "riddle": "what can be broken without being held",
+      "gold": "a <unk>",
+      "gold_canon": "a <unk>",
+      "k1_pred": "an promise cards",
+      "k1_correct": false,
+      "k10_pred": "an promise cards",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            283,
+            133,
+            133,
+            231
+          ],
+          "raw": "an promise promise cards",
+          "canon": "an promise cards",
+          "log_prob": -0.033231109380722046
+        },
+        {
+          "ids": [
+            283,
+            133,
+            133,
+            231
+          ],
+          "raw": "an promise promise cards",
+          "canon": "an promise cards",
+          "log_prob": -0.033231109380722046
+        },
+        {
+          "ids": [
+            283,
+            133,
+            133,
+            231
+          ],
+          "raw": "an promise promise cards",
+          "canon": "an promise cards",
+          "log_prob": -0.033231109380722046
+        },
+        {
+          "ids": [
+            283,
+            133,
+            133,
+            231
+          ],
+          "raw": "an promise promise cards",
+          "canon": "an promise cards",
+          "log_prob": -0.033231109380722046
+        },
+        {
+          "ids": [
+            283,
+            133,
+            133,
+            231
+          ],
+          "raw": "an promise promise cards",
+          "canon": "an promise cards",
+          "log_prob": -0.033231109380722046
+        },
+        {
+          "ids": [
+            283,
+            133,
+            133,
+            231
+          ],
+          "raw": "an promise promise cards",
+          "canon": "an promise cards",
+          "log_prob": -0.033231109380722046
+        },
+        {
+          "ids": [
+            283,
+            133,
+            133,
+            231
+          ],
+          "raw": "an promise promise cards",
+          "canon": "an promise cards",
+          "log_prob": -0.033231109380722046
+        },
+        {
+          "ids": [
+            283,
+            133,
+            133,
+            231
+          ],
+          "raw": "an promise promise cards",
+          "canon": "an promise cards",
+          "log_prob": -0.033231109380722046
+        },
+        {
+          "ids": [
+            283,
+            133,
+            133,
+            231
+          ],
+          "raw": "an promise promise cards",
+          "canon": "an promise cards",
+          "log_prob": -0.033231109380722046
+        },
+        {
+          "ids": [
+            283,
+            133,
+            133,
+            231
+          ],
+          "raw": "an promise promise cards",
+          "canon": "an promise cards",
+          "log_prob": -0.033231109380722046
+        }
+      ],
+      "vote_counts": {
+        "an promise cards": 10
+      }
+    },
+    {
+      "riddle": "what has an eye but cannot see",
+      "gold": "a needle",
+      "gold_canon": "a needle",
+      "k1_pred": "a needle what cards",
+      "k1_correct": false,
+      "k10_pred": "a needle what cards",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            289,
+            8,
+            231
+          ],
+          "raw": "a needle what cards",
+          "canon": "a needle what cards",
+          "log_prob": -1.7401349544525146
+        },
+        {
+          "ids": [
+            21,
+            289,
+            8,
+            231
+          ],
+          "raw": "a needle what cards",
+          "canon": "a needle what cards",
+          "log_prob": -1.7401349544525146
+        },
+        {
+          "ids": [
+            21,
+            289,
+            8,
+            231
+          ],
+          "raw": "a needle what cards",
+          "canon": "a needle what cards",
+          "log_prob": -1.7401349544525146
+        },
+        {
+          "ids": [
+            21,
+            289,
+            8,
+            231
+          ],
+          "raw": "a needle what cards",
+          "canon": "a needle what cards",
+          "log_prob": -1.7401349544525146
+        },
+        {
+          "ids": [
+            21,
+            289,
+            8,
+            231
+          ],
+          "raw": "a needle what cards",
+          "canon": "a needle what cards",
+          "log_prob": -1.7401349544525146
+        },
+        {
+          "ids": [
+            21,
+            289,
+            8,
+            231
+          ],
+          "raw": "a needle what cards",
+          "canon": "a needle what cards",
+          "log_prob": -1.7401349544525146
+        },
+        {
+          "ids": [
+            21,
+            289,
+            8,
+            231
+          ],
+          "raw": "a needle what cards",
+          "canon": "a needle what cards",
+          "log_prob": -1.7401349544525146
+        },
+        {
+          "ids": [
+            21,
+            289,
+            8,
+            231
+          ],
+          "raw": "a needle what cards",
+          "canon": "a needle what cards",
+          "log_prob": -1.7401349544525146
+        },
+        {
+          "ids": [
+            21,
+            289,
+            8,
+            231
+          ],
+          "raw": "a needle what cards",
+          "canon": "a needle what cards",
+          "log_prob": -1.7401349544525146
+        },
+        {
+          "ids": [
+            21,
+            289,
+            8,
+            231
+          ],
+          "raw": "a needle what cards",
+          "canon": "a needle what cards",
+          "log_prob": -1.7401349544525146
+        }
+      ],
+      "vote_counts": {
+        "a needle what cards": 10
+      }
+    },
+    {
+      "riddle": "what s black and white and read all over",
+      "gold": "a newspaper",
+      "gold_canon": "a newspaper",
+      "k1_pred": "a newspaper cards",
+      "k1_correct": false,
+      "k10_pred": "a newspaper cards",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            448,
+            448,
+            231
+          ],
+          "raw": "a newspaper newspaper cards",
+          "canon": "a newspaper cards",
+          "log_prob": -0.0009787185117602348
+        },
+        {
+          "ids": [
+            21,
+            448,
+            448,
+            231
+          ],
+          "raw": "a newspaper newspaper cards",
+          "canon": "a newspaper cards",
+          "log_prob": -0.0009787185117602348
+        },
+        {
+          "ids": [
+            21,
+            448,
+            448,
+            231
+          ],
+          "raw": "a newspaper newspaper cards",
+          "canon": "a newspaper cards",
+          "log_prob": -0.0009787185117602348
+        },
+        {
+          "ids": [
+            21,
+            448,
+            448,
+            231
+          ],
+          "raw": "a newspaper newspaper cards",
+          "canon": "a newspaper cards",
+          "log_prob": -0.0009787185117602348
+        },
+        {
+          "ids": [
+            21,
+            448,
+            448,
+            231
+          ],
+          "raw": "a newspaper newspaper cards",
+          "canon": "a newspaper cards",
+          "log_prob": -0.0009787185117602348
+        },
+        {
+          "ids": [
+            21,
+            448,
+            448,
+            231
+          ],
+          "raw": "a newspaper newspaper cards",
+          "canon": "a newspaper cards",
+          "log_prob": -0.0009787185117602348
+        },
+        {
+          "ids": [
+            21,
+            448,
+            448,
+            231
+          ],
+          "raw": "a newspaper newspaper cards",
+          "canon": "a newspaper cards",
+          "log_prob": -0.0009787185117602348
+        },
+        {
+          "ids": [
+            21,
+            448,
+            448,
+            231
+          ],
+          "raw": "a newspaper newspaper cards",
+          "canon": "a newspaper cards",
+          "log_prob": -0.0009787185117602348
+        },
+        {
+          "ids": [
+            21,
+            448,
+            448,
+            231
+          ],
+          "raw": "a newspaper newspaper cards",
+          "canon": "a newspaper cards",
+          "log_prob": -0.0009787185117602348
+        },
+        {
+          "ids": [
+            21,
+            448,
+            448,
+            231
+          ],
+          "raw": "a newspaper newspaper cards",
+          "canon": "a newspaper cards",
+          "log_prob": -0.0009787185117602348
+        }
+      ],
+      "vote_counts": {
+        "a newspaper cards": 10
+      }
+    },
+    {
+      "riddle": "what can t talk but will reply when spoken to",
+      "gold": "an echo",
+      "gold_canon": "an echo",
+      "k1_pred": "a and avoid you",
+      "k1_correct": false,
+      "k10_pred": "a and avoid you",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            38,
+            309,
+            4
+          ],
+          "raw": "a and avoid you",
+          "canon": "a and avoid you",
+          "log_prob": -4.843255043029785
+        },
+        {
+          "ids": [
+            21,
+            38,
+            309,
+            4
+          ],
+          "raw": "a and avoid you",
+          "canon": "a and avoid you",
+          "log_prob": -4.843255043029785
+        },
+        {
+          "ids": [
+            21,
+            38,
+            309,
+            4
+          ],
+          "raw": "a and avoid you",
+          "canon": "a and avoid you",
+          "log_prob": -4.843255043029785
+        },
+        {
+          "ids": [
+            21,
+            38,
+            309,
+            4
+          ],
+          "raw": "a and avoid you",
+          "canon": "a and avoid you",
+          "log_prob": -4.843255043029785
+        },
+        {
+          "ids": [
+            21,
+            38,
+            309,
+            4
+          ],
+          "raw": "a and avoid you",
+          "canon": "a and avoid you",
+          "log_prob": -4.843255043029785
+        },
+        {
+          "ids": [
+            21,
+            38,
+            309,
+            4
+          ],
+          "raw": "a and avoid you",
+          "canon": "a and avoid you",
+          "log_prob": -4.843255043029785
+        },
+        {
+          "ids": [
+            21,
+            38,
+            309,
+            4
+          ],
+          "raw": "a and avoid you",
+          "canon": "a and avoid you",
+          "log_prob": -4.843255043029785
+        },
+        {
+          "ids": [
+            21,
+            38,
+            309,
+            4
+          ],
+          "raw": "a and avoid you",
+          "canon": "a and avoid you",
+          "log_prob": -4.843255043029785
+        },
+        {
+          "ids": [
+            21,
+            38,
+            309,
+            4
+          ],
+          "raw": "a and avoid you",
+          "canon": "a and avoid you",
+          "log_prob": -4.843255043029785
+        },
+        {
+          "ids": [
+            21,
+            38,
+            309,
+            4
+          ],
+          "raw": "a and avoid you",
+          "canon": "a and avoid you",
+          "log_prob": -4.843255043029785
+        }
+      ],
+      "vote_counts": {
+        "a and avoid you": 10
+      }
+    },
+    {
+      "riddle": "what has four fingers and a thumb but is not alive",
+      "gold": "a glove",
+      "gold_canon": "a glove",
+      "k1_pred": "a glove cards",
+      "k1_correct": false,
+      "k10_pred": "a glove cards",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            139,
+            139,
+            231
+          ],
+          "raw": "a glove glove cards",
+          "canon": "a glove cards",
+          "log_prob": -0.003003351390361786
+        },
+        {
+          "ids": [
+            21,
+            139,
+            139,
+            231
+          ],
+          "raw": "a glove glove cards",
+          "canon": "a glove cards",
+          "log_prob": -0.003003351390361786
+        },
+        {
+          "ids": [
+            21,
+            139,
+            139,
+            231
+          ],
+          "raw": "a glove glove cards",
+          "canon": "a glove cards",
+          "log_prob": -0.003003351390361786
+        },
+        {
+          "ids": [
+            21,
+            139,
+            139,
+            231
+          ],
+          "raw": "a glove glove cards",
+          "canon": "a glove cards",
+          "log_prob": -0.003003351390361786
+        },
+        {
+          "ids": [
+            21,
+            139,
+            139,
+            231
+          ],
+          "raw": "a glove glove cards",
+          "canon": "a glove cards",
+          "log_prob": -0.003003351390361786
+        },
+        {
+          "ids": [
+            21,
+            139,
+            139,
+            231
+          ],
+          "raw": "a glove glove cards",
+          "canon": "a glove cards",
+          "log_prob": -0.003003351390361786
+        },
+        {
+          "ids": [
+            21,
+            139,
+            139,
+            231
+          ],
+          "raw": "a glove glove cards",
+          "canon": "a glove cards",
+          "log_prob": -0.003003351390361786
+        },
+        {
+          "ids": [
+            21,
+            139,
+            139,
+            231
+          ],
+          "raw": "a glove glove cards",
+          "canon": "a glove cards",
+          "log_prob": -0.003003351390361786
+        },
+        {
+          "ids": [
+            21,
+            139,
+            139,
+            231
+          ],
+          "raw": "a glove glove cards",
+          "canon": "a glove cards",
+          "log_prob": -0.003003351390361786
+        },
+        {
+          "ids": [
+            21,
+            139,
+            139,
+            231
+          ],
+          "raw": "a glove glove cards",
+          "canon": "a glove cards",
+          "log_prob": -0.003003351390361786
+        }
+      ],
+      "vote_counts": {
+        "a glove cards": 10
+      }
+    },
+    {
+      "riddle": "what is lighter than a feather yet the strongest person can t hold it for long",
+      "gold": "your breath",
+      "gold_canon": "your breath",
+      "k1_pred": "your no and you",
+      "k1_correct": false,
+      "k10_pred": "your no and you",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            203,
+            15,
+            38,
+            4
+          ],
+          "raw": "your no and you",
+          "canon": "your no and you",
+          "log_prob": -5.262375831604004
+        },
+        {
+          "ids": [
+            203,
+            15,
+            38,
+            4
+          ],
+          "raw": "your no and you",
+          "canon": "your no and you",
+          "log_prob": -5.262375831604004
+        },
+        {
+          "ids": [
+            203,
+            15,
+            38,
+            4
+          ],
+          "raw": "your no and you",
+          "canon": "your no and you",
+          "log_prob": -5.262375831604004
+        },
+        {
+          "ids": [
+            203,
+            15,
+            38,
+            4
+          ],
+          "raw": "your no and you",
+          "canon": "your no and you",
+          "log_prob": -5.262375831604004
+        },
+        {
+          "ids": [
+            203,
+            15,
+            38,
+            4
+          ],
+          "raw": "your no and you",
+          "canon": "your no and you",
+          "log_prob": -5.262375831604004
+        },
+        {
+          "ids": [
+            203,
+            15,
+            38,
+            231
+          ],
+          "raw": "your no and cards",
+          "canon": "your no and cards",
+          "log_prob": -3.2757349014282227
+        },
+        {
+          "ids": [
+            203,
+            15,
+            38,
+            4
+          ],
+          "raw": "your no and you",
+          "canon": "your no and you",
+          "log_prob": -5.262375831604004
+        },
+        {
+          "ids": [
+            203,
+            15,
+            38,
+            4
+          ],
+          "raw": "your no and you",
+          "canon": "your no and you",
+          "log_prob": -5.262375831604004
+        },
+        {
+          "ids": [
+            203,
+            15,
+            38,
+            4
+          ],
+          "raw": "your no and you",
+          "canon": "your no and you",
+          "log_prob": -5.262375831604004
+        },
+        {
+          "ids": [
+            203,
+            15,
+            38,
+            4
+          ],
+          "raw": "your no and you",
+          "canon": "your no and you",
+          "log_prob": -5.262375831604004
+        }
+      ],
+      "vote_counts": {
+        "your no and you": 9,
+        "your no and cards": 1
+      }
+    },
+    {
+      "riddle": "what has a thumb and four fingers but isn t alive",
+      "gold": "a glove",
+      "gold_canon": "a glove",
+      "k1_pred": "a glove cards",
+      "k1_correct": false,
+      "k10_pred": "a glove cards",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            139,
+            139,
+            231
+          ],
+          "raw": "a glove glove cards",
+          "canon": "a glove cards",
+          "log_prob": -0.0028021212201565504
+        },
+        {
+          "ids": [
+            21,
+            139,
+            139,
+            231
+          ],
+          "raw": "a glove glove cards",
+          "canon": "a glove cards",
+          "log_prob": -0.0028021212201565504
+        },
+        {
+          "ids": [
+            21,
+            139,
+            139,
+            231
+          ],
+          "raw": "a glove glove cards",
+          "canon": "a glove cards",
+          "log_prob": -0.0028021212201565504
+        },
+        {
+          "ids": [
+            21,
+            139,
+            139,
+            231
+          ],
+          "raw": "a glove glove cards",
+          "canon": "a glove cards",
+          "log_prob": -0.0028021212201565504
+        },
+        {
+          "ids": [
+            21,
+            139,
+            139,
+            231
+          ],
+          "raw": "a glove glove cards",
+          "canon": "a glove cards",
+          "log_prob": -0.0028021212201565504
+        },
+        {
+          "ids": [
+            21,
+            139,
+            139,
+            231
+          ],
+          "raw": "a glove glove cards",
+          "canon": "a glove cards",
+          "log_prob": -0.0028021212201565504
+        },
+        {
+          "ids": [
+            21,
+            139,
+            139,
+            231
+          ],
+          "raw": "a glove glove cards",
+          "canon": "a glove cards",
+          "log_prob": -0.0028021212201565504
+        },
+        {
+          "ids": [
+            21,
+            139,
+            139,
+            231
+          ],
+          "raw": "a glove glove cards",
+          "canon": "a glove cards",
+          "log_prob": -0.0028021212201565504
+        },
+        {
+          "ids": [
+            21,
+            139,
+            139,
+            231
+          ],
+          "raw": "a glove glove cards",
+          "canon": "a glove cards",
+          "log_prob": -0.0028021212201565504
+        },
+        {
+          "ids": [
+            21,
+            139,
+            139,
+            231
+          ],
+          "raw": "a glove glove cards",
+          "canon": "a glove cards",
+          "log_prob": -0.0028021212201565504
+        }
+      ],
+      "vote_counts": {
+        "a glove cards": 10
+      }
+    },
+    {
+      "riddle": "what kind of coat is always wet when you put it on",
+      "gold": "a coat of <unk>",
+      "gold_canon": "a coat of <unk>",
+      "k1_pred": "a keys in no",
+      "k1_correct": false,
+      "k10_pred": "a keys in no",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            24,
+            32,
+            15
+          ],
+          "raw": "a keys in no",
+          "canon": "a keys in no",
+          "log_prob": -4.949711322784424
+        },
+        {
+          "ids": [
+            21,
+            24,
+            32,
+            15
+          ],
+          "raw": "a keys in no",
+          "canon": "a keys in no",
+          "log_prob": -4.949711322784424
+        },
+        {
+          "ids": [
+            21,
+            24,
+            32,
+            15
+          ],
+          "raw": "a keys in no",
+          "canon": "a keys in no",
+          "log_prob": -4.949711322784424
+        },
+        {
+          "ids": [
+            21,
+            24,
+            32,
+            15
+          ],
+          "raw": "a keys in no",
+          "canon": "a keys in no",
+          "log_prob": -4.949711322784424
+        },
+        {
+          "ids": [
+            21,
+            24,
+            32,
+            15
+          ],
+          "raw": "a keys in no",
+          "canon": "a keys in no",
+          "log_prob": -4.949711322784424
+        },
+        {
+          "ids": [
+            21,
+            24,
+            32,
+            15
+          ],
+          "raw": "a keys in no",
+          "canon": "a keys in no",
+          "log_prob": -4.949711322784424
+        },
+        {
+          "ids": [
+            21,
+            24,
+            32,
+            15
+          ],
+          "raw": "a keys in no",
+          "canon": "a keys in no",
+          "log_prob": -4.949711322784424
+        },
+        {
+          "ids": [
+            21,
+            24,
+            32,
+            15
+          ],
+          "raw": "a keys in no",
+          "canon": "a keys in no",
+          "log_prob": -4.949711322784424
+        },
+        {
+          "ids": [
+            21,
+            24,
+            32,
+            15
+          ],
+          "raw": "a keys in no",
+          "canon": "a keys in no",
+          "log_prob": -4.949711322784424
+        },
+        {
+          "ids": [
+            21,
+            24,
+            32,
+            15
+          ],
+          "raw": "a keys in no",
+          "canon": "a keys in no",
+          "log_prob": -4.949711322784424
+        }
+      ],
+      "vote_counts": {
+        "a keys in no": 10
+      }
+    },
+    {
+      "riddle": "what has many teeth but cannot bite",
+      "gold": "a comb",
+      "gold_canon": "a comb",
+      "k1_pred": "a comb cards",
+      "k1_correct": false,
+      "k10_pred": "a comb cards",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            119,
+            119,
+            231
+          ],
+          "raw": "a comb comb cards",
+          "canon": "a comb cards",
+          "log_prob": -0.028079388663172722
+        },
+        {
+          "ids": [
+            21,
+            119,
+            119,
+            231
+          ],
+          "raw": "a comb comb cards",
+          "canon": "a comb cards",
+          "log_prob": -0.028079388663172722
+        },
+        {
+          "ids": [
+            21,
+            119,
+            119,
+            231
+          ],
+          "raw": "a comb comb cards",
+          "canon": "a comb cards",
+          "log_prob": -0.028079388663172722
+        },
+        {
+          "ids": [
+            21,
+            119,
+            119,
+            231
+          ],
+          "raw": "a comb comb cards",
+          "canon": "a comb cards",
+          "log_prob": -0.028079388663172722
+        },
+        {
+          "ids": [
+            21,
+            119,
+            119,
+            231
+          ],
+          "raw": "a comb comb cards",
+          "canon": "a comb cards",
+          "log_prob": -0.028079388663172722
+        },
+        {
+          "ids": [
+            21,
+            119,
+            119,
+            231
+          ],
+          "raw": "a comb comb cards",
+          "canon": "a comb cards",
+          "log_prob": -0.028079388663172722
+        },
+        {
+          "ids": [
+            21,
+            119,
+            119,
+            231
+          ],
+          "raw": "a comb comb cards",
+          "canon": "a comb cards",
+          "log_prob": -0.028079388663172722
+        },
+        {
+          "ids": [
+            21,
+            119,
+            119,
+            231
+          ],
+          "raw": "a comb comb cards",
+          "canon": "a comb cards",
+          "log_prob": -0.028079388663172722
+        },
+        {
+          "ids": [
+            21,
+            119,
+            119,
+            231
+          ],
+          "raw": "a comb comb cards",
+          "canon": "a comb cards",
+          "log_prob": -0.028079388663172722
+        },
+        {
+          "ids": [
+            21,
+            119,
+            119,
+            231
+          ],
+          "raw": "a comb comb cards",
+          "canon": "a comb cards",
+          "log_prob": -0.028079388663172722
+        }
+      ],
+      "vote_counts": {
+        "a comb cards": 10
+      }
+    },
+    {
+      "riddle": "what belongs to you but is used by others",
+      "gold": "your name",
+      "gold_canon": "your name",
+      "k1_pred": "your name",
+      "k1_correct": true,
+      "k10_pred": "your name",
+      "k10_correct": true,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            203,
+            264,
+            264,
+            264
+          ],
+          "raw": "your name name name",
+          "canon": "your name",
+          "log_prob": -0.04018426313996315
+        },
+        {
+          "ids": [
+            203,
+            264,
+            264,
+            264
+          ],
+          "raw": "your name name name",
+          "canon": "your name",
+          "log_prob": -0.04018426313996315
+        },
+        {
+          "ids": [
+            203,
+            264,
+            264,
+            264
+          ],
+          "raw": "your name name name",
+          "canon": "your name",
+          "log_prob": -0.04018426313996315
+        },
+        {
+          "ids": [
+            203,
+            264,
+            264,
+            264
+          ],
+          "raw": "your name name name",
+          "canon": "your name",
+          "log_prob": -0.04018426313996315
+        },
+        {
+          "ids": [
+            203,
+            264,
+            264,
+            264
+          ],
+          "raw": "your name name name",
+          "canon": "your name",
+          "log_prob": -0.04018426313996315
+        },
+        {
+          "ids": [
+            203,
+            264,
+            264,
+            264
+          ],
+          "raw": "your name name name",
+          "canon": "your name",
+          "log_prob": -0.04018426313996315
+        },
+        {
+          "ids": [
+            203,
+            264,
+            264,
+            264
+          ],
+          "raw": "your name name name",
+          "canon": "your name",
+          "log_prob": -0.04018426313996315
+        },
+        {
+          "ids": [
+            203,
+            264,
+            264,
+            264
+          ],
+          "raw": "your name name name",
+          "canon": "your name",
+          "log_prob": -0.04018426313996315
+        },
+        {
+          "ids": [
+            203,
+            264,
+            264,
+            264
+          ],
+          "raw": "your name name name",
+          "canon": "your name",
+          "log_prob": -0.04018426313996315
+        },
+        {
+          "ids": [
+            203,
+            264,
+            264,
+            264
+          ],
+          "raw": "your name name name",
+          "canon": "your name",
+          "log_prob": -0.04018426313996315
+        }
+      ],
+      "vote_counts": {
+        "your name": 10
+      }
+    },
+    {
+      "riddle": "what can you hold in your hand but can never touch",
+      "gold": "your reflection",
+      "gold_canon": "your reflection",
+      "k1_pred": "your left hand cards",
+      "k1_correct": false,
+      "k10_pred": "your left hand cards",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            203,
+            387,
+            388,
+            231
+          ],
+          "raw": "your left hand cards",
+          "canon": "your left hand cards",
+          "log_prob": -1.297207236289978
+        },
+        {
+          "ids": [
+            203,
+            387,
+            388,
+            231
+          ],
+          "raw": "your left hand cards",
+          "canon": "your left hand cards",
+          "log_prob": -1.297207236289978
+        },
+        {
+          "ids": [
+            203,
+            387,
+            388,
+            231
+          ],
+          "raw": "your left hand cards",
+          "canon": "your left hand cards",
+          "log_prob": -1.297207236289978
+        },
+        {
+          "ids": [
+            203,
+            387,
+            388,
+            231
+          ],
+          "raw": "your left hand cards",
+          "canon": "your left hand cards",
+          "log_prob": -1.297207236289978
+        },
+        {
+          "ids": [
+            203,
+            387,
+            388,
+            231
+          ],
+          "raw": "your left hand cards",
+          "canon": "your left hand cards",
+          "log_prob": -1.297207236289978
+        },
+        {
+          "ids": [
+            203,
+            387,
+            388,
+            231
+          ],
+          "raw": "your left hand cards",
+          "canon": "your left hand cards",
+          "log_prob": -1.297207236289978
+        },
+        {
+          "ids": [
+            203,
+            387,
+            388,
+            231
+          ],
+          "raw": "your left hand cards",
+          "canon": "your left hand cards",
+          "log_prob": -1.297207236289978
+        },
+        {
+          "ids": [
+            203,
+            387,
+            388,
+            231
+          ],
+          "raw": "your left hand cards",
+          "canon": "your left hand cards",
+          "log_prob": -1.297207236289978
+        },
+        {
+          "ids": [
+            203,
+            387,
+            388,
+            231
+          ],
+          "raw": "your left hand cards",
+          "canon": "your left hand cards",
+          "log_prob": -1.297207236289978
+        },
+        {
+          "ids": [
+            203,
+            387,
+            388,
+            231
+          ],
+          "raw": "your left hand cards",
+          "canon": "your left hand cards",
+          "log_prob": -1.297207236289978
+        }
+      ],
+      "vote_counts": {
+        "your left hand cards": 10
+      }
+    },
+    {
+      "riddle": "what has many needles but doesn t sew",
+      "gold": "a <unk> tree",
+      "gold_canon": "a <unk> tree",
+      "k1_pred": "a pine tree cards",
+      "k1_correct": false,
+      "k10_pred": "a pine tree cards",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            194,
+            195,
+            231
+          ],
+          "raw": "a pine tree cards",
+          "canon": "a pine tree cards",
+          "log_prob": -0.0019332997035235167
+        },
+        {
+          "ids": [
+            21,
+            194,
+            195,
+            231
+          ],
+          "raw": "a pine tree cards",
+          "canon": "a pine tree cards",
+          "log_prob": -0.0019332997035235167
+        },
+        {
+          "ids": [
+            21,
+            194,
+            195,
+            231
+          ],
+          "raw": "a pine tree cards",
+          "canon": "a pine tree cards",
+          "log_prob": -0.0019332997035235167
+        },
+        {
+          "ids": [
+            21,
+            194,
+            195,
+            231
+          ],
+          "raw": "a pine tree cards",
+          "canon": "a pine tree cards",
+          "log_prob": -0.0019332997035235167
+        },
+        {
+          "ids": [
+            21,
+            194,
+            195,
+            231
+          ],
+          "raw": "a pine tree cards",
+          "canon": "a pine tree cards",
+          "log_prob": -0.0019332997035235167
+        },
+        {
+          "ids": [
+            21,
+            194,
+            195,
+            231
+          ],
+          "raw": "a pine tree cards",
+          "canon": "a pine tree cards",
+          "log_prob": -0.0019332997035235167
+        },
+        {
+          "ids": [
+            21,
+            194,
+            195,
+            231
+          ],
+          "raw": "a pine tree cards",
+          "canon": "a pine tree cards",
+          "log_prob": -0.0019332997035235167
+        },
+        {
+          "ids": [
+            21,
+            194,
+            195,
+            231
+          ],
+          "raw": "a pine tree cards",
+          "canon": "a pine tree cards",
+          "log_prob": -0.0019332997035235167
+        },
+        {
+          "ids": [
+            21,
+            194,
+            195,
+            231
+          ],
+          "raw": "a pine tree cards",
+          "canon": "a pine tree cards",
+          "log_prob": -0.0019332997035235167
+        },
+        {
+          "ids": [
+            21,
+            194,
+            195,
+            231
+          ],
+          "raw": "a pine tree cards",
+          "canon": "a pine tree cards",
+          "log_prob": -0.0019332997035235167
+        }
+      ],
+      "vote_counts": {
+        "a pine tree cards": 10
+      }
+    },
+    {
+      "riddle": "what runs but never walks has a bed but never sleeps has a mouth but never talks",
+      "gold": "a river",
+      "gold_canon": "a river",
+      "k1_pred": "a river",
+      "k1_correct": true,
+      "k10_pred": "a river",
+      "k10_correct": true,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            238,
+            238,
+            238
+          ],
+          "raw": "a river river river",
+          "canon": "a river",
+          "log_prob": -0.009011505171656609
+        },
+        {
+          "ids": [
+            21,
+            238,
+            238,
+            238
+          ],
+          "raw": "a river river river",
+          "canon": "a river",
+          "log_prob": -0.009011505171656609
+        },
+        {
+          "ids": [
+            21,
+            238,
+            238,
+            238
+          ],
+          "raw": "a river river river",
+          "canon": "a river",
+          "log_prob": -0.009011505171656609
+        },
+        {
+          "ids": [
+            21,
+            238,
+            238,
+            238
+          ],
+          "raw": "a river river river",
+          "canon": "a river",
+          "log_prob": -0.009011505171656609
+        },
+        {
+          "ids": [
+            21,
+            238,
+            238,
+            238
+          ],
+          "raw": "a river river river",
+          "canon": "a river",
+          "log_prob": -0.009011505171656609
+        },
+        {
+          "ids": [
+            21,
+            238,
+            238,
+            238
+          ],
+          "raw": "a river river river",
+          "canon": "a river",
+          "log_prob": -0.009011505171656609
+        },
+        {
+          "ids": [
+            21,
+            238,
+            238,
+            238
+          ],
+          "raw": "a river river river",
+          "canon": "a river",
+          "log_prob": -0.009011505171656609
+        },
+        {
+          "ids": [
+            21,
+            238,
+            238,
+            238
+          ],
+          "raw": "a river river river",
+          "canon": "a river",
+          "log_prob": -0.009011505171656609
+        },
+        {
+          "ids": [
+            21,
+            238,
+            238,
+            238
+          ],
+          "raw": "a river river river",
+          "canon": "a river",
+          "log_prob": -0.009011505171656609
+        },
+        {
+          "ids": [
+            21,
+            238,
+            238,
+            238
+          ],
+          "raw": "a river river river",
+          "canon": "a river",
+          "log_prob": -0.009011505171656609
+        }
+      ],
+      "vote_counts": {
+        "a river": 10
+      }
+    },
+    {
+      "riddle": "what gets bigger the more you take away",
+      "gold": "a hole",
+      "gold_canon": "a hole",
+      "k1_pred": "a hole cards",
+      "k1_correct": false,
+      "k10_pred": "a hole cards",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            173,
+            173,
+            231
+          ],
+          "raw": "a hole hole cards",
+          "canon": "a hole cards",
+          "log_prob": -0.07155074179172516
+        },
+        {
+          "ids": [
+            21,
+            173,
+            173,
+            231
+          ],
+          "raw": "a hole hole cards",
+          "canon": "a hole cards",
+          "log_prob": -0.07155074179172516
+        },
+        {
+          "ids": [
+            21,
+            173,
+            173,
+            231
+          ],
+          "raw": "a hole hole cards",
+          "canon": "a hole cards",
+          "log_prob": -0.07155074179172516
+        },
+        {
+          "ids": [
+            21,
+            173,
+            173,
+            231
+          ],
+          "raw": "a hole hole cards",
+          "canon": "a hole cards",
+          "log_prob": -0.07155074179172516
+        },
+        {
+          "ids": [
+            21,
+            173,
+            173,
+            231
+          ],
+          "raw": "a hole hole cards",
+          "canon": "a hole cards",
+          "log_prob": -0.07155074179172516
+        },
+        {
+          "ids": [
+            21,
+            173,
+            173,
+            173
+          ],
+          "raw": "a hole hole hole",
+          "canon": "a hole",
+          "log_prob": -0.08204342424869537
+        },
+        {
+          "ids": [
+            21,
+            173,
+            173,
+            231
+          ],
+          "raw": "a hole hole cards",
+          "canon": "a hole cards",
+          "log_prob": -0.07155074179172516
+        },
+        {
+          "ids": [
+            21,
+            173,
+            173,
+            231
+          ],
+          "raw": "a hole hole cards",
+          "canon": "a hole cards",
+          "log_prob": -0.07155074179172516
+        },
+        {
+          "ids": [
+            21,
+            173,
+            173,
+            231
+          ],
+          "raw": "a hole hole cards",
+          "canon": "a hole cards",
+          "log_prob": -0.07155074179172516
+        },
+        {
+          "ids": [
+            21,
+            173,
+            173,
+            231
+          ],
+          "raw": "a hole hole cards",
+          "canon": "a hole cards",
+          "log_prob": -0.07155074179172516
+        }
+      ],
+      "vote_counts": {
+        "a hole cards": 9,
+        "a hole": 1
+      }
+    },
+    {
+      "riddle": "i speak without a mouth and hear without ears what am i",
+      "gold": "an echo",
+      "gold_canon": "an echo",
+      "k1_pred": "an echo cards",
+      "k1_correct": false,
+      "k10_pred": "an echo cards",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            283,
+            293,
+            293,
+            231
+          ],
+          "raw": "an echo echo cards",
+          "canon": "an echo cards",
+          "log_prob": -0.023920802399516106
+        },
+        {
+          "ids": [
+            283,
+            293,
+            293,
+            231
+          ],
+          "raw": "an echo echo cards",
+          "canon": "an echo cards",
+          "log_prob": -0.023920802399516106
+        },
+        {
+          "ids": [
+            283,
+            293,
+            293,
+            231
+          ],
+          "raw": "an echo echo cards",
+          "canon": "an echo cards",
+          "log_prob": -0.023920802399516106
+        },
+        {
+          "ids": [
+            283,
+            293,
+            293,
+            231
+          ],
+          "raw": "an echo echo cards",
+          "canon": "an echo cards",
+          "log_prob": -0.023920802399516106
+        },
+        {
+          "ids": [
+            283,
+            293,
+            293,
+            231
+          ],
+          "raw": "an echo echo cards",
+          "canon": "an echo cards",
+          "log_prob": -0.023920802399516106
+        },
+        {
+          "ids": [
+            283,
+            293,
+            293,
+            231
+          ],
+          "raw": "an echo echo cards",
+          "canon": "an echo cards",
+          "log_prob": -0.023920802399516106
+        },
+        {
+          "ids": [
+            283,
+            293,
+            293,
+            231
+          ],
+          "raw": "an echo echo cards",
+          "canon": "an echo cards",
+          "log_prob": -0.023920802399516106
+        },
+        {
+          "ids": [
+            283,
+            293,
+            293,
+            231
+          ],
+          "raw": "an echo echo cards",
+          "canon": "an echo cards",
+          "log_prob": -0.023920802399516106
+        },
+        {
+          "ids": [
+            283,
+            293,
+            293,
+            231
+          ],
+          "raw": "an echo echo cards",
+          "canon": "an echo cards",
+          "log_prob": -0.023920802399516106
+        },
+        {
+          "ids": [
+            283,
+            293,
+            293,
+            231
+          ],
+          "raw": "an echo echo cards",
+          "canon": "an echo cards",
+          "log_prob": -0.023920802399516106
+        }
+      ],
+      "vote_counts": {
+        "an echo cards": 10
+      }
+    },
+    {
+      "riddle": "the more you take away the more i become what am i",
+      "gold": "a hole",
+      "gold_canon": "a hole",
+      "k1_pred": "a keys in cards",
+      "k1_correct": false,
+      "k10_pred": "a keys in cards",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            24,
+            32,
+            231
+          ],
+          "raw": "a keys in cards",
+          "canon": "a keys in cards",
+          "log_prob": -3.365981340408325
+        },
+        {
+          "ids": [
+            21,
+            24,
+            32,
+            231
+          ],
+          "raw": "a keys in cards",
+          "canon": "a keys in cards",
+          "log_prob": -3.365981340408325
+        },
+        {
+          "ids": [
+            21,
+            24,
+            32,
+            231
+          ],
+          "raw": "a keys in cards",
+          "canon": "a keys in cards",
+          "log_prob": -3.365981340408325
+        },
+        {
+          "ids": [
+            21,
+            24,
+            32,
+            231
+          ],
+          "raw": "a keys in cards",
+          "canon": "a keys in cards",
+          "log_prob": -3.365981340408325
+        },
+        {
+          "ids": [
+            21,
+            24,
+            32,
+            231
+          ],
+          "raw": "a keys in cards",
+          "canon": "a keys in cards",
+          "log_prob": -3.365981340408325
+        },
+        {
+          "ids": [
+            21,
+            24,
+            32,
+            231
+          ],
+          "raw": "a keys in cards",
+          "canon": "a keys in cards",
+          "log_prob": -3.365981340408325
+        },
+        {
+          "ids": [
+            21,
+            24,
+            32,
+            231
+          ],
+          "raw": "a keys in cards",
+          "canon": "a keys in cards",
+          "log_prob": -3.365981340408325
+        },
+        {
+          "ids": [
+            21,
+            24,
+            32,
+            231
+          ],
+          "raw": "a keys in cards",
+          "canon": "a keys in cards",
+          "log_prob": -3.365981340408325
+        },
+        {
+          "ids": [
+            21,
+            24,
+            32,
+            231
+          ],
+          "raw": "a keys in cards",
+          "canon": "a keys in cards",
+          "log_prob": -3.365981340408325
+        },
+        {
+          "ids": [
+            21,
+            24,
+            32,
+            231
+          ],
+          "raw": "a keys in cards",
+          "canon": "a keys in cards",
+          "log_prob": -3.365981340408325
+        }
+      ],
+      "vote_counts": {
+        "a keys in cards": 10
+      }
+    },
+    {
+      "riddle": "what can you hold in your right hand but not in your left hand",
+      "gold": "your left hand",
+      "gold_canon": "your left hand",
+      "k1_pred": "your right hand",
+      "k1_correct": false,
+      "k10_pred": "your right hand",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            203,
+            150,
+            388,
+            150
+          ],
+          "raw": "your right hand right",
+          "canon": "your right hand",
+          "log_prob": -0.8390913605690002
+        },
+        {
+          "ids": [
+            203,
+            150,
+            388,
+            150
+          ],
+          "raw": "your right hand right",
+          "canon": "your right hand",
+          "log_prob": -0.8390913605690002
+        },
+        {
+          "ids": [
+            203,
+            150,
+            388,
+            150
+          ],
+          "raw": "your right hand right",
+          "canon": "your right hand",
+          "log_prob": -0.8390913605690002
+        },
+        {
+          "ids": [
+            203,
+            150,
+            388,
+            150
+          ],
+          "raw": "your right hand right",
+          "canon": "your right hand",
+          "log_prob": -0.8390913605690002
+        },
+        {
+          "ids": [
+            203,
+            150,
+            388,
+            150
+          ],
+          "raw": "your right hand right",
+          "canon": "your right hand",
+          "log_prob": -0.8390913605690002
+        },
+        {
+          "ids": [
+            203,
+            150,
+            388,
+            150
+          ],
+          "raw": "your right hand right",
+          "canon": "your right hand",
+          "log_prob": -0.8390913605690002
+        },
+        {
+          "ids": [
+            203,
+            150,
+            388,
+            150
+          ],
+          "raw": "your right hand right",
+          "canon": "your right hand",
+          "log_prob": -0.8390913605690002
+        },
+        {
+          "ids": [
+            203,
+            150,
+            388,
+            150
+          ],
+          "raw": "your right hand right",
+          "canon": "your right hand",
+          "log_prob": -0.8390913605690002
+        },
+        {
+          "ids": [
+            203,
+            150,
+            388,
+            150
+          ],
+          "raw": "your right hand right",
+          "canon": "your right hand",
+          "log_prob": -0.8390913605690002
+        },
+        {
+          "ids": [
+            203,
+            150,
+            388,
+            150
+          ],
+          "raw": "your right hand right",
+          "canon": "your right hand",
+          "log_prob": -0.8390913605690002
+        }
+      ],
+      "vote_counts": {
+        "your right hand": 10
+      }
+    },
+    {
+      "riddle": "what is cut on a table but never eaten",
+      "gold": "a deck of cards",
+      "gold_canon": "a deck of cards",
+      "k1_pred": "a deck of cards",
+      "k1_correct": true,
+      "k10_pred": "a deck of cards",
+      "k10_correct": true,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            230,
+            51,
+            231
+          ],
+          "raw": "a deck of cards",
+          "canon": "a deck of cards",
+          "log_prob": -2.1754976842203178e-05
+        },
+        {
+          "ids": [
+            21,
+            230,
+            51,
+            231
+          ],
+          "raw": "a deck of cards",
+          "canon": "a deck of cards",
+          "log_prob": -2.1754976842203178e-05
+        },
+        {
+          "ids": [
+            21,
+            230,
+            51,
+            231
+          ],
+          "raw": "a deck of cards",
+          "canon": "a deck of cards",
+          "log_prob": -2.1754976842203178e-05
+        },
+        {
+          "ids": [
+            21,
+            230,
+            51,
+            231
+          ],
+          "raw": "a deck of cards",
+          "canon": "a deck of cards",
+          "log_prob": -2.1754976842203178e-05
+        },
+        {
+          "ids": [
+            21,
+            230,
+            51,
+            231
+          ],
+          "raw": "a deck of cards",
+          "canon": "a deck of cards",
+          "log_prob": -2.1754976842203178e-05
+        },
+        {
+          "ids": [
+            21,
+            230,
+            51,
+            231
+          ],
+          "raw": "a deck of cards",
+          "canon": "a deck of cards",
+          "log_prob": -2.1754976842203178e-05
+        },
+        {
+          "ids": [
+            21,
+            230,
+            51,
+            231
+          ],
+          "raw": "a deck of cards",
+          "canon": "a deck of cards",
+          "log_prob": -2.1754976842203178e-05
+        },
+        {
+          "ids": [
+            21,
+            230,
+            51,
+            231
+          ],
+          "raw": "a deck of cards",
+          "canon": "a deck of cards",
+          "log_prob": -2.1754976842203178e-05
+        },
+        {
+          "ids": [
+            21,
+            230,
+            51,
+            231
+          ],
+          "raw": "a deck of cards",
+          "canon": "a deck of cards",
+          "log_prob": -2.1754976842203178e-05
+        },
+        {
+          "ids": [
+            21,
+            230,
+            51,
+            231
+          ],
+          "raw": "a deck of cards",
+          "canon": "a deck of cards",
+          "log_prob": -2.1754976842203178e-05
+        }
+      ],
+      "vote_counts": {
+        "a deck of cards": 10
+      }
+    },
+    {
+      "riddle": "what begins with t and ends with t and has t in it",
+      "gold": "a teapot",
+      "gold_canon": "a teapot",
+      "k1_pred": "a teapot cards",
+      "k1_correct": false,
+      "k10_pred": "a teapot cards",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            115,
+            115,
+            231
+          ],
+          "raw": "a teapot teapot cards",
+          "canon": "a teapot cards",
+          "log_prob": -0.011267444118857384
+        },
+        {
+          "ids": [
+            21,
+            115,
+            115,
+            231
+          ],
+          "raw": "a teapot teapot cards",
+          "canon": "a teapot cards",
+          "log_prob": -0.011267444118857384
+        },
+        {
+          "ids": [
+            21,
+            115,
+            115,
+            231
+          ],
+          "raw": "a teapot teapot cards",
+          "canon": "a teapot cards",
+          "log_prob": -0.011267444118857384
+        },
+        {
+          "ids": [
+            21,
+            115,
+            115,
+            231
+          ],
+          "raw": "a teapot teapot cards",
+          "canon": "a teapot cards",
+          "log_prob": -0.011267444118857384
+        },
+        {
+          "ids": [
+            21,
+            115,
+            115,
+            231
+          ],
+          "raw": "a teapot teapot cards",
+          "canon": "a teapot cards",
+          "log_prob": -0.011267444118857384
+        },
+        {
+          "ids": [
+            21,
+            115,
+            115,
+            231
+          ],
+          "raw": "a teapot teapot cards",
+          "canon": "a teapot cards",
+          "log_prob": -0.011267444118857384
+        },
+        {
+          "ids": [
+            21,
+            115,
+            115,
+            231
+          ],
+          "raw": "a teapot teapot cards",
+          "canon": "a teapot cards",
+          "log_prob": -0.011267444118857384
+        },
+        {
+          "ids": [
+            21,
+            115,
+            115,
+            231
+          ],
+          "raw": "a teapot teapot cards",
+          "canon": "a teapot cards",
+          "log_prob": -0.011267444118857384
+        },
+        {
+          "ids": [
+            21,
+            115,
+            115,
+            231
+          ],
+          "raw": "a teapot teapot cards",
+          "canon": "a teapot cards",
+          "log_prob": -0.011267444118857384
+        },
+        {
+          "ids": [
+            21,
+            115,
+            115,
+            231
+          ],
+          "raw": "a teapot teapot cards",
+          "canon": "a teapot cards",
+          "log_prob": -0.011267444118857384
+        }
+      ],
+      "vote_counts": {
+        "a teapot cards": 10
+      }
+    },
+    {
+      "riddle": "what can travel around the world while staying in the same corner",
+      "gold": "a stamp",
+      "gold_canon": "a stamp",
+      "k1_pred": "a stamp",
+      "k1_correct": true,
+      "k10_pred": "a stamp",
+      "k10_correct": true,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            159,
+            159,
+            159
+          ],
+          "raw": "a stamp stamp stamp",
+          "canon": "a stamp",
+          "log_prob": -0.015617485158145428
+        },
+        {
+          "ids": [
+            21,
+            159,
+            159,
+            159
+          ],
+          "raw": "a stamp stamp stamp",
+          "canon": "a stamp",
+          "log_prob": -0.015617485158145428
+        },
+        {
+          "ids": [
+            21,
+            159,
+            159,
+            159
+          ],
+          "raw": "a stamp stamp stamp",
+          "canon": "a stamp",
+          "log_prob": -0.015617485158145428
+        },
+        {
+          "ids": [
+            21,
+            159,
+            159,
+            159
+          ],
+          "raw": "a stamp stamp stamp",
+          "canon": "a stamp",
+          "log_prob": -0.015617485158145428
+        },
+        {
+          "ids": [
+            21,
+            159,
+            159,
+            159
+          ],
+          "raw": "a stamp stamp stamp",
+          "canon": "a stamp",
+          "log_prob": -0.015617485158145428
+        },
+        {
+          "ids": [
+            21,
+            159,
+            159,
+            159
+          ],
+          "raw": "a stamp stamp stamp",
+          "canon": "a stamp",
+          "log_prob": -0.015617485158145428
+        },
+        {
+          "ids": [
+            21,
+            159,
+            159,
+            159
+          ],
+          "raw": "a stamp stamp stamp",
+          "canon": "a stamp",
+          "log_prob": -0.015617485158145428
+        },
+        {
+          "ids": [
+            21,
+            159,
+            159,
+            159
+          ],
+          "raw": "a stamp stamp stamp",
+          "canon": "a stamp",
+          "log_prob": -0.015617485158145428
+        },
+        {
+          "ids": [
+            21,
+            159,
+            159,
+            159
+          ],
+          "raw": "a stamp stamp stamp",
+          "canon": "a stamp",
+          "log_prob": -0.015617485158145428
+        },
+        {
+          "ids": [
+            21,
+            159,
+            159,
+            159
+          ],
+          "raw": "a stamp stamp stamp",
+          "canon": "a stamp",
+          "log_prob": -0.015617485158145428
+        }
+      ],
+      "vote_counts": {
+        "a stamp": 10
+      }
+    },
+    {
+      "riddle": "what flies when it s born lies when it s alive and runs when it s dead",
+      "gold": "a snowflake",
+      "gold_canon": "a snowflake",
+      "k1_pred": "a can no",
+      "k1_correct": false,
+      "k10_pred": "a can no",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            28,
+            15,
+            15
+          ],
+          "raw": "a can no no",
+          "canon": "a can no",
+          "log_prob": -5.234079360961914
+        },
+        {
+          "ids": [
+            21,
+            28,
+            15,
+            15
+          ],
+          "raw": "a can no no",
+          "canon": "a can no",
+          "log_prob": -5.234079360961914
+        },
+        {
+          "ids": [
+            21,
+            28,
+            15,
+            15
+          ],
+          "raw": "a can no no",
+          "canon": "a can no",
+          "log_prob": -5.234079360961914
+        },
+        {
+          "ids": [
+            21,
+            28,
+            15,
+            15
+          ],
+          "raw": "a can no no",
+          "canon": "a can no",
+          "log_prob": -5.234079360961914
+        },
+        {
+          "ids": [
+            21,
+            28,
+            32,
+            15
+          ],
+          "raw": "a can in no",
+          "canon": "a can in no",
+          "log_prob": -5.296206951141357
+        },
+        {
+          "ids": [
+            21,
+            28,
+            15,
+            15
+          ],
+          "raw": "a can no no",
+          "canon": "a can no",
+          "log_prob": -5.234079360961914
+        },
+        {
+          "ids": [
+            21,
+            28,
+            15,
+            15
+          ],
+          "raw": "a can no no",
+          "canon": "a can no",
+          "log_prob": -5.234079360961914
+        },
+        {
+          "ids": [
+            21,
+            28,
+            15,
+            15
+          ],
+          "raw": "a can no no",
+          "canon": "a can no",
+          "log_prob": -5.234079360961914
+        },
+        {
+          "ids": [
+            21,
+            28,
+            15,
+            15
+          ],
+          "raw": "a can no no",
+          "canon": "a can no",
+          "log_prob": -5.234079360961914
+        },
+        {
+          "ids": [
+            21,
+            28,
+            32,
+            15
+          ],
+          "raw": "a can in no",
+          "canon": "a can in no",
+          "log_prob": -5.296206951141357
+        }
+      ],
+      "vote_counts": {
+        "a can no": 8,
+        "a can in no": 2
+      }
+    },
+    {
+      "riddle": "i am not alive but i can grow i don t have lungs but i need air what am i",
+      "gold": "a fire",
+      "gold_canon": "a fire",
+      "k1_pred": "a fire cards",
+      "k1_correct": false,
+      "k10_pred": "a fire cards",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            83,
+            83,
+            231
+          ],
+          "raw": "a fire fire cards",
+          "canon": "a fire cards",
+          "log_prob": -0.021331684663891792
+        },
+        {
+          "ids": [
+            21,
+            83,
+            83,
+            231
+          ],
+          "raw": "a fire fire cards",
+          "canon": "a fire cards",
+          "log_prob": -0.021331684663891792
+        },
+        {
+          "ids": [
+            21,
+            83,
+            83,
+            231
+          ],
+          "raw": "a fire fire cards",
+          "canon": "a fire cards",
+          "log_prob": -0.021331684663891792
+        },
+        {
+          "ids": [
+            21,
+            83,
+            83,
+            231
+          ],
+          "raw": "a fire fire cards",
+          "canon": "a fire cards",
+          "log_prob": -0.021331684663891792
+        },
+        {
+          "ids": [
+            21,
+            83,
+            83,
+            231
+          ],
+          "raw": "a fire fire cards",
+          "canon": "a fire cards",
+          "log_prob": -0.021331684663891792
+        },
+        {
+          "ids": [
+            21,
+            83,
+            83,
+            231
+          ],
+          "raw": "a fire fire cards",
+          "canon": "a fire cards",
+          "log_prob": -0.021331684663891792
+        },
+        {
+          "ids": [
+            21,
+            83,
+            83,
+            231
+          ],
+          "raw": "a fire fire cards",
+          "canon": "a fire cards",
+          "log_prob": -0.021331684663891792
+        },
+        {
+          "ids": [
+            21,
+            83,
+            83,
+            231
+          ],
+          "raw": "a fire fire cards",
+          "canon": "a fire cards",
+          "log_prob": -0.021331684663891792
+        },
+        {
+          "ids": [
+            21,
+            83,
+            83,
+            231
+          ],
+          "raw": "a fire fire cards",
+          "canon": "a fire cards",
+          "log_prob": -0.021331684663891792
+        },
+        {
+          "ids": [
+            21,
+            83,
+            83,
+            231
+          ],
+          "raw": "a fire fire cards",
+          "canon": "a fire cards",
+          "log_prob": -0.021331684663891792
+        }
+      ],
+      "vote_counts": {
+        "a fire cards": 10
+      }
+    },
+    {
+      "riddle": "what runs but never gets tired",
+      "gold": "a river",
+      "gold_canon": "a river",
+      "k1_pred": "a refrigerator what cards",
+      "k1_correct": false,
+      "k10_pred": "a refrigerator what cards",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            486,
+            8,
+            231
+          ],
+          "raw": "a refrigerator what cards",
+          "canon": "a refrigerator what cards",
+          "log_prob": -1.795674204826355
+        },
+        {
+          "ids": [
+            21,
+            486,
+            8,
+            231
+          ],
+          "raw": "a refrigerator what cards",
+          "canon": "a refrigerator what cards",
+          "log_prob": -1.795674204826355
+        },
+        {
+          "ids": [
+            21,
+            486,
+            8,
+            231
+          ],
+          "raw": "a refrigerator what cards",
+          "canon": "a refrigerator what cards",
+          "log_prob": -1.795674204826355
+        },
+        {
+          "ids": [
+            21,
+            486,
+            8,
+            231
+          ],
+          "raw": "a refrigerator what cards",
+          "canon": "a refrigerator what cards",
+          "log_prob": -1.795674204826355
+        },
+        {
+          "ids": [
+            21,
+            486,
+            8,
+            231
+          ],
+          "raw": "a refrigerator what cards",
+          "canon": "a refrigerator what cards",
+          "log_prob": -1.795674204826355
+        },
+        {
+          "ids": [
+            21,
+            486,
+            8,
+            231
+          ],
+          "raw": "a refrigerator what cards",
+          "canon": "a refrigerator what cards",
+          "log_prob": -1.795674204826355
+        },
+        {
+          "ids": [
+            21,
+            486,
+            8,
+            231
+          ],
+          "raw": "a refrigerator what cards",
+          "canon": "a refrigerator what cards",
+          "log_prob": -1.795674204826355
+        },
+        {
+          "ids": [
+            21,
+            486,
+            8,
+            231
+          ],
+          "raw": "a refrigerator what cards",
+          "canon": "a refrigerator what cards",
+          "log_prob": -1.795674204826355
+        },
+        {
+          "ids": [
+            21,
+            486,
+            8,
+            231
+          ],
+          "raw": "a refrigerator what cards",
+          "canon": "a refrigerator what cards",
+          "log_prob": -1.795674204826355
+        },
+        {
+          "ids": [
+            21,
+            486,
+            8,
+            231
+          ],
+          "raw": "a refrigerator what cards",
+          "canon": "a refrigerator what cards",
+          "log_prob": -1.795674204826355
+        }
+      ],
+      "vote_counts": {
+        "a refrigerator what cards": 10
+      }
+    },
+    {
+      "riddle": "what can you break without touching it",
+      "gold": "a promise",
+      "gold_canon": "a promise",
+      "k1_pred": "a conversation cards",
+      "k1_correct": false,
+      "k10_pred": "a conversation cards",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            326,
+            326,
+            231
+          ],
+          "raw": "a conversation conversation cards",
+          "canon": "a conversation cards",
+          "log_prob": -0.014346052892506123
+        },
+        {
+          "ids": [
+            21,
+            326,
+            326,
+            231
+          ],
+          "raw": "a conversation conversation cards",
+          "canon": "a conversation cards",
+          "log_prob": -0.014346052892506123
+        },
+        {
+          "ids": [
+            21,
+            326,
+            326,
+            231
+          ],
+          "raw": "a conversation conversation cards",
+          "canon": "a conversation cards",
+          "log_prob": -0.014346052892506123
+        },
+        {
+          "ids": [
+            21,
+            326,
+            326,
+            231
+          ],
+          "raw": "a conversation conversation cards",
+          "canon": "a conversation cards",
+          "log_prob": -0.014346052892506123
+        },
+        {
+          "ids": [
+            21,
+            326,
+            326,
+            231
+          ],
+          "raw": "a conversation conversation cards",
+          "canon": "a conversation cards",
+          "log_prob": -0.014346052892506123
+        },
+        {
+          "ids": [
+            21,
+            326,
+            326,
+            231
+          ],
+          "raw": "a conversation conversation cards",
+          "canon": "a conversation cards",
+          "log_prob": -0.014346052892506123
+        },
+        {
+          "ids": [
+            21,
+            326,
+            326,
+            231
+          ],
+          "raw": "a conversation conversation cards",
+          "canon": "a conversation cards",
+          "log_prob": -0.014346052892506123
+        },
+        {
+          "ids": [
+            21,
+            326,
+            326,
+            231
+          ],
+          "raw": "a conversation conversation cards",
+          "canon": "a conversation cards",
+          "log_prob": -0.014346052892506123
+        },
+        {
+          "ids": [
+            21,
+            326,
+            326,
+            231
+          ],
+          "raw": "a conversation conversation cards",
+          "canon": "a conversation cards",
+          "log_prob": -0.014346052892506123
+        },
+        {
+          "ids": [
+            21,
+            326,
+            326,
+            231
+          ],
+          "raw": "a conversation conversation cards",
+          "canon": "a conversation cards",
+          "log_prob": -0.014346052892506123
+        }
+      ],
+      "vote_counts": {
+        "a conversation cards": 10
+      }
+    },
+    {
+      "riddle": "what is always moving but never gets anywhere",
+      "gold": "time",
+      "gold_canon": "time",
+      "k1_pred": "a keys never you",
+      "k1_correct": false,
+      "k10_pred": "a keys never you",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            24,
+            92,
+            4
+          ],
+          "raw": "a keys never you",
+          "canon": "a keys never you",
+          "log_prob": -5.268858432769775
+        },
+        {
+          "ids": [
+            21,
+            24,
+            92,
+            4
+          ],
+          "raw": "a keys never you",
+          "canon": "a keys never you",
+          "log_prob": -5.268858432769775
+        },
+        {
+          "ids": [
+            21,
+            24,
+            92,
+            4
+          ],
+          "raw": "a keys never you",
+          "canon": "a keys never you",
+          "log_prob": -5.268858432769775
+        },
+        {
+          "ids": [
+            21,
+            24,
+            92,
+            4
+          ],
+          "raw": "a keys never you",
+          "canon": "a keys never you",
+          "log_prob": -5.268858432769775
+        },
+        {
+          "ids": [
+            21,
+            24,
+            92,
+            4
+          ],
+          "raw": "a keys never you",
+          "canon": "a keys never you",
+          "log_prob": -5.268858432769775
+        },
+        {
+          "ids": [
+            21,
+            24,
+            92,
+            4
+          ],
+          "raw": "a keys never you",
+          "canon": "a keys never you",
+          "log_prob": -5.268858432769775
+        },
+        {
+          "ids": [
+            21,
+            24,
+            92,
+            4
+          ],
+          "raw": "a keys never you",
+          "canon": "a keys never you",
+          "log_prob": -5.268858432769775
+        },
+        {
+          "ids": [
+            21,
+            24,
+            92,
+            4
+          ],
+          "raw": "a keys never you",
+          "canon": "a keys never you",
+          "log_prob": -5.268858432769775
+        },
+        {
+          "ids": [
+            21,
+            24,
+            92,
+            4
+          ],
+          "raw": "a keys never you",
+          "canon": "a keys never you",
+          "log_prob": -5.268858432769775
+        },
+        {
+          "ids": [
+            21,
+            24,
+            92,
+            4
+          ],
+          "raw": "a keys never you",
+          "canon": "a keys never you",
+          "log_prob": -5.268858432769775
+        }
+      ],
+      "vote_counts": {
+        "a keys never you": 10
+      }
+    },
+    {
+      "riddle": "what has hands but no arms and a face but no eyes",
+      "gold": "a clock",
+      "gold_canon": "a clock",
+      "k1_pred": "a clock cards",
+      "k1_correct": false,
+      "k10_pred": "a clock cards",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            128,
+            128,
+            231
+          ],
+          "raw": "a clock clock cards",
+          "canon": "a clock cards",
+          "log_prob": -0.0028905526269227266
+        },
+        {
+          "ids": [
+            21,
+            128,
+            128,
+            231
+          ],
+          "raw": "a clock clock cards",
+          "canon": "a clock cards",
+          "log_prob": -0.0028905526269227266
+        },
+        {
+          "ids": [
+            21,
+            128,
+            128,
+            231
+          ],
+          "raw": "a clock clock cards",
+          "canon": "a clock cards",
+          "log_prob": -0.0028905526269227266
+        },
+        {
+          "ids": [
+            21,
+            128,
+            128,
+            231
+          ],
+          "raw": "a clock clock cards",
+          "canon": "a clock cards",
+          "log_prob": -0.0028905526269227266
+        },
+        {
+          "ids": [
+            21,
+            128,
+            128,
+            231
+          ],
+          "raw": "a clock clock cards",
+          "canon": "a clock cards",
+          "log_prob": -0.0028905526269227266
+        },
+        {
+          "ids": [
+            21,
+            128,
+            128,
+            231
+          ],
+          "raw": "a clock clock cards",
+          "canon": "a clock cards",
+          "log_prob": -0.0028905526269227266
+        },
+        {
+          "ids": [
+            21,
+            128,
+            128,
+            231
+          ],
+          "raw": "a clock clock cards",
+          "canon": "a clock cards",
+          "log_prob": -0.0028905526269227266
+        },
+        {
+          "ids": [
+            21,
+            128,
+            128,
+            231
+          ],
+          "raw": "a clock clock cards",
+          "canon": "a clock cards",
+          "log_prob": -0.0028905526269227266
+        },
+        {
+          "ids": [
+            21,
+            128,
+            128,
+            231
+          ],
+          "raw": "a clock clock cards",
+          "canon": "a clock cards",
+          "log_prob": -0.0028905526269227266
+        },
+        {
+          "ids": [
+            21,
+            128,
+            128,
+            231
+          ],
+          "raw": "a clock clock cards",
+          "canon": "a clock cards",
+          "log_prob": -0.0028905526269227266
+        }
+      ],
+      "vote_counts": {
+        "a clock cards": 10
+      }
+    },
+    {
+      "riddle": "i m light as a feather yet the strongest man can t hold me for more than 5 minutes what am i",
+      "gold": "breath",
+      "gold_canon": "breath",
+      "k1_pred": "breath",
+      "k1_correct": true,
+      "k10_pred": "breath",
+      "k10_correct": true,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            74,
+            74,
+            74,
+            74
+          ],
+          "raw": "breath breath breath breath",
+          "canon": "breath",
+          "log_prob": -0.005965882912278175
+        },
+        {
+          "ids": [
+            74,
+            74,
+            74,
+            74
+          ],
+          "raw": "breath breath breath breath",
+          "canon": "breath",
+          "log_prob": -0.005965882912278175
+        },
+        {
+          "ids": [
+            74,
+            74,
+            74,
+            74
+          ],
+          "raw": "breath breath breath breath",
+          "canon": "breath",
+          "log_prob": -0.005965882912278175
+        },
+        {
+          "ids": [
+            74,
+            74,
+            74,
+            74
+          ],
+          "raw": "breath breath breath breath",
+          "canon": "breath",
+          "log_prob": -0.005965882912278175
+        },
+        {
+          "ids": [
+            74,
+            74,
+            74,
+            74
+          ],
+          "raw": "breath breath breath breath",
+          "canon": "breath",
+          "log_prob": -0.005965882912278175
+        },
+        {
+          "ids": [
+            74,
+            74,
+            74,
+            74
+          ],
+          "raw": "breath breath breath breath",
+          "canon": "breath",
+          "log_prob": -0.005965882912278175
+        },
+        {
+          "ids": [
+            74,
+            74,
+            74,
+            74
+          ],
+          "raw": "breath breath breath breath",
+          "canon": "breath",
+          "log_prob": -0.005965882912278175
+        },
+        {
+          "ids": [
+            74,
+            74,
+            74,
+            74
+          ],
+          "raw": "breath breath breath breath",
+          "canon": "breath",
+          "log_prob": -0.005965882912278175
+        },
+        {
+          "ids": [
+            74,
+            74,
+            74,
+            74
+          ],
+          "raw": "breath breath breath breath",
+          "canon": "breath",
+          "log_prob": -0.005965882912278175
+        },
+        {
+          "ids": [
+            74,
+            74,
+            74,
+            74
+          ],
+          "raw": "breath breath breath breath",
+          "canon": "breath",
+          "log_prob": -0.005965882912278175
+        }
+      ],
+      "vote_counts": {
+        "breath": 10
+      }
+    },
+    {
+      "riddle": "what is seen in the middle of march and april but can t be seen at the beginning or end of either month",
+      "gold": "the letter r",
+      "gold_canon": "the letter r",
+      "k1_pred": "the keys r never",
+      "k1_correct": false,
+      "k10_pred": "the keys r never",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            2,
+            24,
+            411,
+            92
+          ],
+          "raw": "the keys r never",
+          "canon": "the keys r never",
+          "log_prob": -3.182593822479248
+        },
+        {
+          "ids": [
+            2,
+            24,
+            411,
+            92
+          ],
+          "raw": "the keys r never",
+          "canon": "the keys r never",
+          "log_prob": -3.182593822479248
+        },
+        {
+          "ids": [
+            2,
+            24,
+            411,
+            92
+          ],
+          "raw": "the keys r never",
+          "canon": "the keys r never",
+          "log_prob": -3.182593822479248
+        },
+        {
+          "ids": [
+            2,
+            24,
+            411,
+            92
+          ],
+          "raw": "the keys r never",
+          "canon": "the keys r never",
+          "log_prob": -3.182593822479248
+        },
+        {
+          "ids": [
+            2,
+            24,
+            411,
+            92
+          ],
+          "raw": "the keys r never",
+          "canon": "the keys r never",
+          "log_prob": -3.182593822479248
+        },
+        {
+          "ids": [
+            2,
+            24,
+            411,
+            92
+          ],
+          "raw": "the keys r never",
+          "canon": "the keys r never",
+          "log_prob": -3.182593822479248
+        },
+        {
+          "ids": [
+            2,
+            24,
+            411,
+            92
+          ],
+          "raw": "the keys r never",
+          "canon": "the keys r never",
+          "log_prob": -3.182593822479248
+        },
+        {
+          "ids": [
+            2,
+            24,
+            411,
+            92
+          ],
+          "raw": "the keys r never",
+          "canon": "the keys r never",
+          "log_prob": -3.182593822479248
+        },
+        {
+          "ids": [
+            2,
+            24,
+            411,
+            92
+          ],
+          "raw": "the keys r never",
+          "canon": "the keys r never",
+          "log_prob": -3.182593822479248
+        },
+        {
+          "ids": [
+            2,
+            24,
+            411,
+            92
+          ],
+          "raw": "the keys r never",
+          "canon": "the keys r never",
+          "log_prob": -3.182593822479248
+        }
+      ],
+      "vote_counts": {
+        "the keys r never": 10
+      }
+    },
+    {
+      "riddle": "what begins with an e and only contains one letter",
+      "gold": "an envelope",
+      "gold_canon": "an envelope",
+      "k1_pred": "a envelope of cards",
+      "k1_correct": false,
+      "k10_pred": "a envelope of cards",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            284,
+            51,
+            231
+          ],
+          "raw": "a envelope of cards",
+          "canon": "a envelope of cards",
+          "log_prob": -0.2950066328048706
+        },
+        {
+          "ids": [
+            21,
+            284,
+            51,
+            231
+          ],
+          "raw": "a envelope of cards",
+          "canon": "a envelope of cards",
+          "log_prob": -0.2950066328048706
+        },
+        {
+          "ids": [
+            21,
+            284,
+            51,
+            231
+          ],
+          "raw": "a envelope of cards",
+          "canon": "a envelope of cards",
+          "log_prob": -0.2950066328048706
+        },
+        {
+          "ids": [
+            21,
+            284,
+            51,
+            231
+          ],
+          "raw": "a envelope of cards",
+          "canon": "a envelope of cards",
+          "log_prob": -0.2950066328048706
+        },
+        {
+          "ids": [
+            21,
+            284,
+            51,
+            231
+          ],
+          "raw": "a envelope of cards",
+          "canon": "a envelope of cards",
+          "log_prob": -0.2950066328048706
+        },
+        {
+          "ids": [
+            21,
+            284,
+            51,
+            231
+          ],
+          "raw": "a envelope of cards",
+          "canon": "a envelope of cards",
+          "log_prob": -0.2950066328048706
+        },
+        {
+          "ids": [
+            21,
+            284,
+            51,
+            231
+          ],
+          "raw": "a envelope of cards",
+          "canon": "a envelope of cards",
+          "log_prob": -0.2950066328048706
+        },
+        {
+          "ids": [
+            21,
+            284,
+            51,
+            231
+          ],
+          "raw": "a envelope of cards",
+          "canon": "a envelope of cards",
+          "log_prob": -0.2950066328048706
+        },
+        {
+          "ids": [
+            21,
+            284,
+            51,
+            231
+          ],
+          "raw": "a envelope of cards",
+          "canon": "a envelope of cards",
+          "log_prob": -0.2950066328048706
+        },
+        {
+          "ids": [
+            21,
+            284,
+            51,
+            231
+          ],
+          "raw": "a envelope of cards",
+          "canon": "a envelope of cards",
+          "log_prob": -0.2950066328048706
+        }
+      ],
+      "vote_counts": {
+        "a envelope of cards": 10
+      }
+    },
+    {
+      "riddle": "i have keys but can t open a door what am i",
+      "gold": "a keyboard",
+      "gold_canon": "a keyboard",
+      "k1_pred": "a piano",
+      "k1_correct": false,
+      "k10_pred": "a piano",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            135,
+            135,
+            135
+          ],
+          "raw": "a piano piano piano",
+          "canon": "a piano",
+          "log_prob": -0.05727129057049751
+        },
+        {
+          "ids": [
+            21,
+            135,
+            135,
+            135
+          ],
+          "raw": "a piano piano piano",
+          "canon": "a piano",
+          "log_prob": -0.05727129057049751
+        },
+        {
+          "ids": [
+            21,
+            135,
+            135,
+            135
+          ],
+          "raw": "a piano piano piano",
+          "canon": "a piano",
+          "log_prob": -0.05727129057049751
+        },
+        {
+          "ids": [
+            21,
+            135,
+            135,
+            135
+          ],
+          "raw": "a piano piano piano",
+          "canon": "a piano",
+          "log_prob": -0.05727129057049751
+        },
+        {
+          "ids": [
+            21,
+            135,
+            135,
+            135
+          ],
+          "raw": "a piano piano piano",
+          "canon": "a piano",
+          "log_prob": -0.05727129057049751
+        },
+        {
+          "ids": [
+            21,
+            135,
+            135,
+            135
+          ],
+          "raw": "a piano piano piano",
+          "canon": "a piano",
+          "log_prob": -0.05727129057049751
+        },
+        {
+          "ids": [
+            21,
+            135,
+            135,
+            135
+          ],
+          "raw": "a piano piano piano",
+          "canon": "a piano",
+          "log_prob": -0.05727129057049751
+        },
+        {
+          "ids": [
+            21,
+            135,
+            135,
+            135
+          ],
+          "raw": "a piano piano piano",
+          "canon": "a piano",
+          "log_prob": -0.05727129057049751
+        },
+        {
+          "ids": [
+            21,
+            135,
+            135,
+            135
+          ],
+          "raw": "a piano piano piano",
+          "canon": "a piano",
+          "log_prob": -0.05727129057049751
+        },
+        {
+          "ids": [
+            21,
+            135,
+            135,
+            135
+          ],
+          "raw": "a piano piano piano",
+          "canon": "a piano",
+          "log_prob": -0.05727129057049751
+        }
+      ],
+      "vote_counts": {
+        "a piano": 10
+      }
+    },
+    {
+      "riddle": "what has a face but no eyes",
+      "gold": "a clock",
+      "gold_canon": "a clock",
+      "k1_pred": "a clock cards",
+      "k1_correct": false,
+      "k10_pred": "a clock cards",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            128,
+            128,
+            231
+          ],
+          "raw": "a clock clock cards",
+          "canon": "a clock cards",
+          "log_prob": -0.005943377502262592
+        },
+        {
+          "ids": [
+            21,
+            128,
+            128,
+            231
+          ],
+          "raw": "a clock clock cards",
+          "canon": "a clock cards",
+          "log_prob": -0.005943377502262592
+        },
+        {
+          "ids": [
+            21,
+            128,
+            128,
+            231
+          ],
+          "raw": "a clock clock cards",
+          "canon": "a clock cards",
+          "log_prob": -0.005943377502262592
+        },
+        {
+          "ids": [
+            21,
+            128,
+            128,
+            231
+          ],
+          "raw": "a clock clock cards",
+          "canon": "a clock cards",
+          "log_prob": -0.005943377502262592
+        },
+        {
+          "ids": [
+            21,
+            128,
+            128,
+            231
+          ],
+          "raw": "a clock clock cards",
+          "canon": "a clock cards",
+          "log_prob": -0.005943377502262592
+        },
+        {
+          "ids": [
+            21,
+            128,
+            128,
+            231
+          ],
+          "raw": "a clock clock cards",
+          "canon": "a clock cards",
+          "log_prob": -0.005943377502262592
+        },
+        {
+          "ids": [
+            21,
+            128,
+            128,
+            231
+          ],
+          "raw": "a clock clock cards",
+          "canon": "a clock cards",
+          "log_prob": -0.005943377502262592
+        },
+        {
+          "ids": [
+            21,
+            128,
+            128,
+            231
+          ],
+          "raw": "a clock clock cards",
+          "canon": "a clock cards",
+          "log_prob": -0.005943377502262592
+        },
+        {
+          "ids": [
+            21,
+            128,
+            128,
+            231
+          ],
+          "raw": "a clock clock cards",
+          "canon": "a clock cards",
+          "log_prob": -0.005943377502262592
+        },
+        {
+          "ids": [
+            21,
+            128,
+            128,
+            231
+          ],
+          "raw": "a clock clock cards",
+          "canon": "a clock cards",
+          "log_prob": -0.005943377502262592
+        }
+      ],
+      "vote_counts": {
+        "a clock cards": 10
+      }
+    },
+    {
+      "riddle": "what has a tail and a head but no body",
+      "gold": "a coin",
+      "gold_canon": "a coin",
+      "k1_pred": "a coin cards",
+      "k1_correct": false,
+      "k10_pred": "a coin cards",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            209,
+            209,
+            231
+          ],
+          "raw": "a coin coin cards",
+          "canon": "a coin cards",
+          "log_prob": -0.030806489288806915
+        },
+        {
+          "ids": [
+            21,
+            209,
+            209,
+            231
+          ],
+          "raw": "a coin coin cards",
+          "canon": "a coin cards",
+          "log_prob": -0.030806489288806915
+        },
+        {
+          "ids": [
+            21,
+            209,
+            209,
+            231
+          ],
+          "raw": "a coin coin cards",
+          "canon": "a coin cards",
+          "log_prob": -0.030806489288806915
+        },
+        {
+          "ids": [
+            21,
+            209,
+            209,
+            231
+          ],
+          "raw": "a coin coin cards",
+          "canon": "a coin cards",
+          "log_prob": -0.030806489288806915
+        },
+        {
+          "ids": [
+            21,
+            209,
+            209,
+            231
+          ],
+          "raw": "a coin coin cards",
+          "canon": "a coin cards",
+          "log_prob": -0.030806489288806915
+        },
+        {
+          "ids": [
+            21,
+            209,
+            209,
+            209
+          ],
+          "raw": "a coin coin coin",
+          "canon": "a coin",
+          "log_prob": -0.1519361436367035
+        },
+        {
+          "ids": [
+            21,
+            209,
+            209,
+            209
+          ],
+          "raw": "a coin coin coin",
+          "canon": "a coin",
+          "log_prob": -0.1519361436367035
+        },
+        {
+          "ids": [
+            21,
+            209,
+            209,
+            231
+          ],
+          "raw": "a coin coin cards",
+          "canon": "a coin cards",
+          "log_prob": -0.030806489288806915
+        },
+        {
+          "ids": [
+            21,
+            209,
+            209,
+            231
+          ],
+          "raw": "a coin coin cards",
+          "canon": "a coin cards",
+          "log_prob": -0.030806489288806915
+        },
+        {
+          "ids": [
+            21,
+            209,
+            209,
+            231
+          ],
+          "raw": "a coin coin cards",
+          "canon": "a coin cards",
+          "log_prob": -0.030806489288806915
+        }
+      ],
+      "vote_counts": {
+        "a coin cards": 8,
+        "a coin": 2
+      }
+    },
+    {
+      "riddle": "what has a bed but doesn t sleep",
+      "gold": "a river",
+      "gold_canon": "a river",
+      "k1_pred": "a can what cards",
+      "k1_correct": false,
+      "k10_pred": "a can what cards",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            28,
+            8,
+            231
+          ],
+          "raw": "a can what cards",
+          "canon": "a can what cards",
+          "log_prob": -3.423891544342041
+        },
+        {
+          "ids": [
+            21,
+            28,
+            8,
+            231
+          ],
+          "raw": "a can what cards",
+          "canon": "a can what cards",
+          "log_prob": -3.423891544342041
+        },
+        {
+          "ids": [
+            21,
+            28,
+            8,
+            231
+          ],
+          "raw": "a can what cards",
+          "canon": "a can what cards",
+          "log_prob": -3.423891544342041
+        },
+        {
+          "ids": [
+            21,
+            28,
+            8,
+            4
+          ],
+          "raw": "a can what you",
+          "canon": "a can what you",
+          "log_prob": -5.532668113708496
+        },
+        {
+          "ids": [
+            21,
+            28,
+            8,
+            231
+          ],
+          "raw": "a can what cards",
+          "canon": "a can what cards",
+          "log_prob": -3.423891544342041
+        },
+        {
+          "ids": [
+            21,
+            28,
+            8,
+            231
+          ],
+          "raw": "a can what cards",
+          "canon": "a can what cards",
+          "log_prob": -3.423891544342041
+        },
+        {
+          "ids": [
+            21,
+            28,
+            8,
+            4
+          ],
+          "raw": "a can what you",
+          "canon": "a can what you",
+          "log_prob": -5.532668113708496
+        },
+        {
+          "ids": [
+            21,
+            28,
+            8,
+            231
+          ],
+          "raw": "a can what cards",
+          "canon": "a can what cards",
+          "log_prob": -3.423891544342041
+        },
+        {
+          "ids": [
+            21,
+            24,
+            8,
+            231
+          ],
+          "raw": "a keys what cards",
+          "canon": "a keys what cards",
+          "log_prob": -3.323610782623291
+        },
+        {
+          "ids": [
+            21,
+            28,
+            8,
+            231
+          ],
+          "raw": "a can what cards",
+          "canon": "a can what cards",
+          "log_prob": -3.423891544342041
+        }
+      ],
+      "vote_counts": {
+        "a can what cards": 7,
+        "a can what you": 2,
+        "a keys what cards": 1
+      }
+    },
+    {
+      "riddle": "what has four wheels and flies but is not an airplane",
+      "gold": "a garbage truck",
+      "gold_canon": "a garbage truck",
+      "k1_pred": "a garbage truck cards",
+      "k1_correct": false,
+      "k10_pred": "a garbage truck cards",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            406,
+            407,
+            231
+          ],
+          "raw": "a garbage truck cards",
+          "canon": "a garbage truck cards",
+          "log_prob": -0.0009891781955957413
+        },
+        {
+          "ids": [
+            21,
+            406,
+            407,
+            231
+          ],
+          "raw": "a garbage truck cards",
+          "canon": "a garbage truck cards",
+          "log_prob": -0.0009891781955957413
+        },
+        {
+          "ids": [
+            21,
+            406,
+            407,
+            231
+          ],
+          "raw": "a garbage truck cards",
+          "canon": "a garbage truck cards",
+          "log_prob": -0.0009891781955957413
+        },
+        {
+          "ids": [
+            21,
+            406,
+            407,
+            231
+          ],
+          "raw": "a garbage truck cards",
+          "canon": "a garbage truck cards",
+          "log_prob": -0.0009891781955957413
+        },
+        {
+          "ids": [
+            21,
+            406,
+            407,
+            231
+          ],
+          "raw": "a garbage truck cards",
+          "canon": "a garbage truck cards",
+          "log_prob": -0.0009891781955957413
+        },
+        {
+          "ids": [
+            21,
+            406,
+            407,
+            231
+          ],
+          "raw": "a garbage truck cards",
+          "canon": "a garbage truck cards",
+          "log_prob": -0.0009891781955957413
+        },
+        {
+          "ids": [
+            21,
+            406,
+            407,
+            231
+          ],
+          "raw": "a garbage truck cards",
+          "canon": "a garbage truck cards",
+          "log_prob": -0.0009891781955957413
+        },
+        {
+          "ids": [
+            21,
+            406,
+            407,
+            231
+          ],
+          "raw": "a garbage truck cards",
+          "canon": "a garbage truck cards",
+          "log_prob": -0.0009891781955957413
+        },
+        {
+          "ids": [
+            21,
+            406,
+            407,
+            231
+          ],
+          "raw": "a garbage truck cards",
+          "canon": "a garbage truck cards",
+          "log_prob": -0.0009891781955957413
+        },
+        {
+          "ids": [
+            21,
+            406,
+            407,
+            231
+          ],
+          "raw": "a garbage truck cards",
+          "canon": "a garbage truck cards",
+          "log_prob": -0.0009891781955957413
+        }
+      ],
+      "vote_counts": {
+        "a garbage truck cards": 10
+      }
+    },
+    {
+      "riddle": "what has a mouth but never speaks",
+      "gold": "a river",
+      "gold_canon": "a river",
+      "k1_pred": "a book you cards",
+      "k1_correct": false,
+      "k10_pred": "a book you cards",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            243,
+            4,
+            231
+          ],
+          "raw": "a book you cards",
+          "canon": "a book you cards",
+          "log_prob": -1.8362399339675903
+        },
+        {
+          "ids": [
+            21,
+            243,
+            4,
+            231
+          ],
+          "raw": "a book you cards",
+          "canon": "a book you cards",
+          "log_prob": -1.8362399339675903
+        },
+        {
+          "ids": [
+            21,
+            243,
+            4,
+            231
+          ],
+          "raw": "a book you cards",
+          "canon": "a book you cards",
+          "log_prob": -1.8362399339675903
+        },
+        {
+          "ids": [
+            21,
+            243,
+            4,
+            231
+          ],
+          "raw": "a book you cards",
+          "canon": "a book you cards",
+          "log_prob": -1.8362399339675903
+        },
+        {
+          "ids": [
+            21,
+            243,
+            4,
+            231
+          ],
+          "raw": "a book you cards",
+          "canon": "a book you cards",
+          "log_prob": -1.8362399339675903
+        },
+        {
+          "ids": [
+            21,
+            243,
+            4,
+            231
+          ],
+          "raw": "a book you cards",
+          "canon": "a book you cards",
+          "log_prob": -1.8362399339675903
+        },
+        {
+          "ids": [
+            21,
+            243,
+            4,
+            231
+          ],
+          "raw": "a book you cards",
+          "canon": "a book you cards",
+          "log_prob": -1.8362399339675903
+        },
+        {
+          "ids": [
+            21,
+            243,
+            4,
+            231
+          ],
+          "raw": "a book you cards",
+          "canon": "a book you cards",
+          "log_prob": -1.8362399339675903
+        },
+        {
+          "ids": [
+            21,
+            243,
+            4,
+            231
+          ],
+          "raw": "a book you cards",
+          "canon": "a book you cards",
+          "log_prob": -1.8362399339675903
+        },
+        {
+          "ids": [
+            21,
+            243,
+            4,
+            231
+          ],
+          "raw": "a book you cards",
+          "canon": "a book you cards",
+          "log_prob": -1.8362399339675903
+        }
+      ],
+      "vote_counts": {
+        "a book you cards": 10
+      }
+    },
+    {
+      "riddle": "what has keys but can't listen to the beauty it unlocks",
+      "gold": "a piano",
+      "gold_canon": "a piano",
+      "k1_pred": "a can in",
+      "k1_correct": false,
+      "k10_pred": "a can in",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            28,
+            32,
+            32
+          ],
+          "raw": "a can in in",
+          "canon": "a can in",
+          "log_prob": -5.1587629318237305
+        },
+        {
+          "ids": [
+            21,
+            28,
+            32,
+            32
+          ],
+          "raw": "a can in in",
+          "canon": "a can in",
+          "log_prob": -5.1587629318237305
+        },
+        {
+          "ids": [
+            21,
+            28,
+            32,
+            32
+          ],
+          "raw": "a can in in",
+          "canon": "a can in",
+          "log_prob": -5.1587629318237305
+        },
+        {
+          "ids": [
+            21,
+            28,
+            32,
+            32
+          ],
+          "raw": "a can in in",
+          "canon": "a can in",
+          "log_prob": -5.1587629318237305
+        },
+        {
+          "ids": [
+            21,
+            28,
+            32,
+            32
+          ],
+          "raw": "a can in in",
+          "canon": "a can in",
+          "log_prob": -5.1587629318237305
+        },
+        {
+          "ids": [
+            21,
+            28,
+            32,
+            32
+          ],
+          "raw": "a can in in",
+          "canon": "a can in",
+          "log_prob": -5.1587629318237305
+        },
+        {
+          "ids": [
+            21,
+            28,
+            32,
+            32
+          ],
+          "raw": "a can in in",
+          "canon": "a can in",
+          "log_prob": -5.1587629318237305
+        },
+        {
+          "ids": [
+            21,
+            28,
+            32,
+            32
+          ],
+          "raw": "a can in in",
+          "canon": "a can in",
+          "log_prob": -5.1587629318237305
+        },
+        {
+          "ids": [
+            21,
+            28,
+            32,
+            32
+          ],
+          "raw": "a can in in",
+          "canon": "a can in",
+          "log_prob": -5.1587629318237305
+        },
+        {
+          "ids": [
+            21,
+            28,
+            32,
+            32
+          ],
+          "raw": "a can in in",
+          "canon": "a can in",
+          "log_prob": -5.1587629318237305
+        }
+      ],
+      "vote_counts": {
+        "a can in": 10
+      }
+    },
+    {
+      "riddle": "what has an eye but can't blink",
+      "gold": "a needle",
+      "gold_canon": "a needle",
+      "k1_pred": "a keys in but",
+      "k1_correct": false,
+      "k10_pred": "a keys in but",
+      "k10_correct": false,
+      "k10_tiebreak": "vote",
+      "samples": [
+        {
+          "ids": [
+            21,
+            24,
+            32,
+            14
+          ],
+          "raw": "a keys in but",
+          "canon": "a keys in but",
+          "log_prob": -5.415072441101074
+        },
+        {
+          "ids": [
+            21,
+            24,
+            32,
+            14
+          ],
+          "raw": "a keys in but",
+          "canon": "a keys in but",
+          "log_prob": -5.415072441101074
+        },
+        {
+          "ids": [
+            21,
+            24,
+            32,
+            14
+          ],
+          "raw": "a keys in but",
+          "canon": "a keys in but",
+          "log_prob": -5.415072441101074
+        },
+        {
+          "ids": [
+            21,
+            24,
+            32,
+            14
+          ],
+          "raw": "a keys in but",
+          "canon": "a keys in but",
+          "log_prob": -5.415072441101074
+        },
+        {
+          "ids": [
+            21,
+            24,
+            32,
+            14
+          ],
+          "raw": "a keys in but",
+          "canon": "a keys in but",
+          "log_prob": -5.415072441101074
+        },
+        {
+          "ids": [
+            21,
+            24,
+            32,
+            14
+          ],
+          "raw": "a keys in but",
+          "canon": "a keys in but",
+          "log_prob": -5.415072441101074
+        },
+        {
+          "ids": [
+            21,
+            24,
+            32,
+            14
+          ],
+          "raw": "a keys in but",
+          "canon": "a keys in but",
+          "log_prob": -5.415072441101074
+        },
+        {
+          "ids": [
+            21,
+            24,
+            32,
+            14
+          ],
+          "raw": "a keys in but",
+          "canon": "a keys in but",
+          "log_prob": -5.415072441101074
+        },
+        {
+          "ids": [
+            21,
+            24,
+            32,
+            14
+          ],
+          "raw": "a keys in but",
+          "canon": "a keys in but",
+          "log_prob": -5.415072441101074
+        },
+        {
+          "ids": [
+            21,
+            24,
+            32,
+            14
+          ],
+          "raw": "a keys in but",
+          "canon": "a keys in but",
+          "log_prob": -5.415072441101074
+        }
+      ],
+      "vote_counts": {
+        "a keys in but": 10
+      }
+    }
+  ]
+}
