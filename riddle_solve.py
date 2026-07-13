@@ -93,7 +93,9 @@ def predict_one(model, schedule, config, vocab, inv_vocab, riddle_text, device,
     tokens = tokenize(riddle_text)[:q_len]
     riddle_ids = encode(tokens, vocab, q_len)
     riddle_tensor = torch.tensor([riddle_ids], device=device)
-    riddle_mask = torch.ones(1, q_len, dtype=torch.bool, device=device)
+    actual_len = min(len(tokens), q_len)
+    riddle_mask = torch.zeros(1, q_len, dtype=torch.bool, device=device)
+    riddle_mask[0, :actual_len] = True
 
     memory = model.encode(riddle_tensor, riddle_mask)
 

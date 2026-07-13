@@ -10,7 +10,7 @@
 | PyTorch | 2.7.1 |
 | CUDA | N/A (P100 incompatibility with PyTorch 2.7 build) |
 | GPU backend | Apple MPS (Metal Performance Shaders) |
-| Repository | `~/riddle-diffusion/` (private git, moved from TB3 repo) |
+| Repository | `riddle-diffusion-lm` (GitHub: beme08/riddle-diffusion-lm) |
 
 ## Dataset
 
@@ -175,27 +175,21 @@ The three-way comparison with Phase 3 reconstructed confirms and refines the ear
 ## Files
 
 ```
-~/riddle-diffusion/
-  riddle_diffusion.py              -- Main implementation
-  RIDDLE_DIFFUSION_REPORT.md       -- This report
-  phase4_output.log                -- Phase 4 (original) training output
-  phase4_eval_output.log           -- Phase 4 retroactive evaluation output
-  phase3_eval_output.log           -- Phase 3 retroactive evaluation output
-  phase4_scheduled_output.log      -- Phase 4 (scheduled) training output
-  phase4_scheduled_eval_output.log -- Phase 4 (scheduled) evaluation output
-    output/
-      smoke/                         -- Phase 1 artifacts
-      phase_builtin_k1/              -- Phase 2 artifacts
-      phase_kaggle_k1/               -- Phase 4 (46.5M, 6k steps) — original Phase 3 overwritten
-      phase_kaggle_k10/              -- Phase 4 original artifacts (3e-4 constant, 20k steps)
-      phase_kaggle_scheduled/        -- Phase 4 scheduled artifacts (1e-4, warmup+cosine)
-      checkpoints/
-        phase3_reconstructed/        -- Phase 3 reconstructed (8M, T=200, 500 steps)
-      eval_retro/                    -- Retroactive evaluations (all checkpoints)
-      diagnostics/
-        phase3_reconstructed_checkpoint/     -- Phase 3 diagnostics (incl. raw-x_t baseline)
-        phase_kaggle_scheduled_checkpoint/   -- Phase 4 diagnostics
-        phase_kaggle_k10_checkpoint/         -- Phase 4 diagnostics
+riddle_diffusion.py              -- Main implementation
+RIDDLE_DIFFUSION_REPORT.md       -- This report
+output/
+  smoke/                         -- Phase 1 artifacts
+  phase_builtin_k1/              -- Phase 2 artifacts
+  phase_kaggle_k1/               -- Phase 4 (46.5M, 6k steps) — original Phase 3 overwritten
+  phase_kaggle_k10/              -- Phase 4 original artifacts (3e-4 constant, 20k steps)
+  phase_kaggle_scheduled/        -- Phase 4 scheduled artifacts (1e-4, warmup+cosine)
+  checkpoints/
+    phase3_reconstructed/        -- Phase 3 reconstructed (8M, T=200, 500 steps)
+  eval_retro/                    -- Retroactive evaluations (all checkpoints)
+  diagnostics/
+    phase3_reconstructed_checkpoint/     -- Phase 3 diagnostics (incl. raw-x_t baseline)
+    phase_kaggle_scheduled_checkpoint/   -- Phase 4 diagnostics
+    phase_kaggle_k10_checkpoint/         -- Phase 4 diagnostics
 ```
 
 ## Limitations

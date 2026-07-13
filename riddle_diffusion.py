@@ -1082,16 +1082,14 @@ def predict_single_riddle(model, schedule, riddle_text, args, device, K=1):
 
     # Tokenize
     tokens = tokenize(riddle_text)[:args.q_len]
-    truncated = len(tokenize(riddle_text)) > args.q_len
     oov_count = sum(1 for t in tokens if t not in vocab)
     oov_tokens = [t for t in tokens if t not in vocab]
 
     # Encode
     riddle_ids = encode(tokens, vocab, args.q_len)
     riddle_tensor = torch.tensor([riddle_ids], device=device)
-    riddle_mask = torch.ones(1, args.q_len, dtype=torch.bool, device=device)
-    if truncated:
-        riddle_mask[0, args.q_len:] = False
+    riddle_mask = torch.zeros(1, args.q_len, dtype=torch.bool, device=device)
+    riddle_mask[0, :len(tokens)] = True
 
     # Encode + generate
     t0 = time.time()
